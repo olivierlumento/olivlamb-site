@@ -37,8 +37,7 @@ bodyClass: accueil
         <span class="cart">{% if f.role and f.role != "Auteur-réalisateur" %}<span class="by">{{ f.role }}</span>{% endif %}<span class="ttl">{{ f.titre }}</span></span>
       </span>
       {%- endif %}
-      <span class="cap"><span class="tag lbl">{{ f.categorie }}</span><b>{{ f.annee }}</b></span>
-      <span class="cap2">{% if f.affiche %}<b>{{ f.titre }}</b> · {% endif %}{{ f.duree }}{% if f.diffusion %} · {{ f.diffusion }}{% endif %}</span>
+      <span class="cap"><span class="sr">{{ f.categorie }}, </span><b>{{ f.annee }}</b><span>{{ f.duree }}{% if f.diffusion %} · {{ f.diffusion }}{% endif %}</span></span>
     </a>
   {%- endfor %}
   </div>
