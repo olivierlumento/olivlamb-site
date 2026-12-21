@@ -7,7 +7,7 @@ duree: 5 x 3 min
 diffusion: Arte.tv
 role: Auteur-réalisateur
 video: https://vimeo.com/667284605
-affiche: /images/films/generations-guerre-dalgerie-les-heritiers/GGA_Heritiers_Maya.jpg
+affiche: /images/films/generations-guerre-dalgerie-les-heritiers/heritiers-affiche.jpg
 photos:
 - image: /images/films/generations-guerre-dalgerie-les-heritiers/GGA_decor.jpg
 presse:
