@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{%- set titrePage = (titre + " – " + site.nom) if titre and page.url != "/" else (site.nom + " – Réalisateur") %}
+{%- set titrePage = (titre + " – " + (titreSuite or site.nom)) if titre and page.url != "/" else (site.nom + " – Réalisateur de documentaires et de fictions") %}
 <title>{{ titrePage }}</title>
 <meta name="description" content="{{ description or site.description }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
@@ -46,7 +46,7 @@
     <div>
       <h2>{{ site.contact_titre }}</h2>
       <p class="foot-mail"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-      {% include "newsletter.njk" %}
+      {% if not (page.url and page.url.startsWith("/films/")) %}{% include "newsletter.njk" %}{% endif %}
       <ul class="foot-liens">
         <li><a href="{{ site.instagram }}">Instagram</a></li>
         <li><a href="{{ site.lumento }}">Lumento</a></li>

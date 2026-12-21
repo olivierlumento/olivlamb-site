@@ -1,23 +1,17 @@
-afficher: false
+afficher: true
 titre: En développement
 projets:
   - titre: Champion·s
     genre: Fiction
     format: Court-métrage · comédie, 15 min
-    texte: Un huis clos dans une salle de spermogramme, avec Pablo Pauly, Louise Massin et Philippe Rebbot.
+    texte: Pantalon sur les chevilles, fesses à l’air, Simon, 35 ans, tente de réaliser un auto-prélèvement pour tester sa fertilité. Son désir de paternité se heurte soudain à ses angoisses, qui prennent vie face à lui.
     statut: Tournage en 2027
+    lien: https://www.helloasso.com/associations/collectif-bamp/collectes/d
+    lien_texte: Soutenir le film sur HelloAsso
   - titre: Première vague
     genre: Fiction
     format: Premier long-métrage
-    texte: 1993. Théo, 14 ans, n’a jamais vu l’océan. Au cœur de la diagonale du vide, il s’entraîne sur la moquette bleue de sa chambre pour devenir surfeur professionnel.
-    statut: En écriture · sélectionné à Clap de Paname
-  - titre: Carrer, café de caractères
-    genre: Documentaire
-    format: Documentaire long-métrage
-    texte: À Chaulgnes, dans la Nièvre, le café de mon village d’enfance rouvre ses portes.
-    statut: Repérages
-  - titre: Déception d’amour
-    genre: Documentaire
-    format: Documentaire long-métrage
-    texte: Une enquête gonzo sur la création autoproduite, à la recherche d’un musicien qui n’a fait qu’un seul disque.
+    texte: 1993. Théo, 14 ans, vit au cœur de la diagonale du vide et n’a jamais vu l’océan. Il s’entraîne pourtant comme un acharné sur la moquette bleue de sa chambre pour devenir surfeur professionnel.
     statut: En écriture
+    lien: https://www.instagram.com/p/DdYt_92CI-s/
+    lien_texte: En résidence d’écriture chez Clap de Paname (2026-2027)

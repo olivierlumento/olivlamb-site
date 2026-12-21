@@ -23,6 +23,13 @@ export default {
       const m = String(data.role || "").match(/avec (.+)$/i);
       return (serie ? "une série" : "un film") + " d’Olivier Lambert" + (m ? " et " + m[1] : "");
     },
+    titreSuite: (data) => {
+      const serie = /\d\s*[x×]\s*\d|épisodes/i.test(String(data.duree || ""));
+      const c = String(data.categorie || "");
+      const genre = c === "Documentaire" ? (serie ? "série documentaire" : "documentaire")
+        : c === "Fiction" ? (serie ? "série" : "court-métrage") : (serie ? "série" : "film");
+      return `${genre} d’Olivier Lambert`;
+    },
     description: (data) => data.description || `${data.titre}, ${data.signature}. ${resume(data.page.inputPath)}`.trim(),
     ogImage: (data) => data.affiche || (data.photos && data.photos[0] && data.photos[0].image) || "",
   },
