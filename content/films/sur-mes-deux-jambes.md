@@ -7,6 +7,9 @@ duree: 77 min / 52 min
 diffusion: Festivals & VOD / France 3 Occitanie
 role: Auteur-réalisateur
 video: https://vimeo.com/680979095/4a4d27a804
+regarder:
+- plateforme: Uptrack (77 min)
+  lien: https://www.uptrackplus.com/content/sur-mes-deux-jambes-125927
 affiche: /images/films/sur-mes-deux-jambes/sur-mes-deux-jambes-affiche.jpg
 photos:
 - image: /images/films/sur-mes-deux-jambes/SurMesDeuxJambes_Still_02.jpg

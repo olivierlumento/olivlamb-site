@@ -36,6 +36,12 @@ layout: layouts/base.njk
         <dt>Année</dt><dd>{{ annee }}</dd>
         {%- if role and role != "Auteur-réalisateur" %}<dt>Rôle</dt><dd>{{ role }}</dd>{% endif %}
       </dl>
+      {%- if regarder and regarder.length %}
+      <div class="fiche-voir">
+        <p>Voir le film en entier</p>
+        {%- for r in regarder %}<a class="fiche-voir-btn" href="{{ r.lien }}" rel="noopener">{{ r.plateforme }} →</a>{% endfor %}
+      </div>
+      {%- endif %}
       {%- if affiche and photos and photos.length %}
       <div class="fiche-affiche">{% picture affiche, "Affiche de " + titre, "260px", "" %}</div>
       {%- endif %}

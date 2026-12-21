@@ -130,6 +130,10 @@ h1, h2, h3 { font-weight: 900; letter-spacing: -.03em; line-height: .98; margin:
 .fiche dt { color: var(--muted); }
 .fiche dd { margin: 0; font-weight: 600; }
 .fiche-affiche { margin-top: 22px; max-width: 220px; }
+.fiche-voir { margin-top: 20px; }
+.fiche-voir p { margin: 0 0 8px; font-size: 15px; color: var(--muted); }
+.fiche-voir-btn { display: inline-block; margin: 0 8px 8px 0; padding: 9px 14px; background: var(--ink); color: var(--paper); font-weight: 700; font-size: 14.5px; text-decoration: none; }
+.fiche-voir-btn:hover { background: var(--c); color: var(--ink); }
 .bloc, .photos { padding-top: clamp(30px, 4vw, 48px); }
 .bloc h2, .photos h2 { font-size: clamp(24px, 2.6vw, 32px); margin-bottom: 16px; }
 .photos-grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }

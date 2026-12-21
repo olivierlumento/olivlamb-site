@@ -31,6 +31,14 @@ content:
       - { name: diffusion, label: Diffusion ou client, type: string, description: "Pour un film institutionnel : le client (ex. Fondation Cartier). Sinon : le diffuseur (ex. France 2)." }
       - { name: role, label: Mon rôle, type: string, default: Auteur-réalisateur, description: "Laisse « Auteur-réalisateur » (non affiché) ou précise si c’est différent, ex. Coréalisateur avec Thomas Salva." }
       - { name: video, label: Lien de la vidéo, type: string, description: "Lien Vimeo ou YouTube (teaser, extrait ou film)." }
+      - name: regarder
+        label: Où voir le film en entier
+        type: object
+        list: true
+        description: "Plateforme VOD, replay… (ex. Uptrack, Arte.tv). S’affiche sous la fiche technique."
+        fields:
+          - { name: plateforme, label: Plateforme, type: string }
+          - { name: lien, label: Lien, type: string }
       - { name: affiche, label: Affiche, type: image, description: "Format portrait. Si pas d’affiche, la 1re photo est utilisée avec un bandeau de couleur." }
       - name: photos
         label: Photos
