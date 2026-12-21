@@ -7,6 +7,7 @@ duree: 4 x 20 min
 diffusion: Arte.tv
 role: Auteur-réalisateur
 video: https://vimeo.com/679097667/8775de1d6d
+affiche: /images/films/generations-guerre-dalgerie/gga-affiche.jpg
 photos:
 - image: /images/films/generations-guerre-dalgerie/FEO_8428.jpg
 - image: /images/films/generations-guerre-dalgerie/FEO_8326-1.jpg
