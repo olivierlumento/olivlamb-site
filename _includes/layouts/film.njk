@@ -1,0 +1,90 @@
+---
+layout: layouts/base.njk
+---
+{%- set g = categorie | genre %}
+{%- set v = video | video %}
+{%- set visuel = (photos[0].image if photos and photos.length else affiche) %}
+<article class="film" data-g="{{ g }}">
+  <header class="wrap film-tete">
+    <p class="film-sur"><span class="tag lbl">{{ categorie }}</span><span class="film-an">{{ annee }}</span></p>
+    <h1>{{ titre }}</h1>
+    <p class="film-meta">{{ signature }}{% if duree %} · {{ duree }}{% endif %}{% if diffusion %} · {{ diffusion }}{% endif %}</p>
+  </header>
+
+  <div class="wrap">
+    {%- if v and v.embed %}
+    <div class="lecteur" data-embed="{{ v.embed }}">
+      {%- if visuel %}{% picture visuel, "", "(max-width: 1180px) 100vw, 1180px", "lecteur-img", true %}{% endif %}
+      <button type="button" class="lire" aria-label="Lire la vidéo de {{ titre }}"><span class="lire-rond" aria-hidden="true"></span><span class="lire-txt">Voir {% if duree and ("min" in duree) and v.type == "vimeo" %}l’extrait{% else %}la vidéo{% endif %}</span></button>
+    </div>
+    {%- elif visuel %}
+    <div class="lecteur sans-video">{% picture visuel, titre, "(max-width: 1180px) 100vw, 1180px", "lecteur-img", true %}</div>
+    {%- endif %}
+  </div>
+
+  <div class="wrap film-corps">
+    <div class="film-texte">
+      {{ content | safe }}
+      {%- if prix and prix.length %}
+      <ul class="prix">{% for p in prix %}<li>{{ p }}</li>{% endfor %}</ul>
+      {%- endif %}
+    </div>
+    <aside class="fiche" aria-label="Fiche technique">
+      <dl>
+        {%- if duree %}<dt>Format</dt><dd>{{ duree }}</dd>{% endif %}
+        {%- if diffusion %}<dt>{{ "Client" if g == "inst" else "Diffusion" }}</dt><dd>{{ diffusion }}</dd>{% endif %}
+        <dt>Année</dt><dd>{{ annee }}</dd>
+        {%- if role %}<dt>Rôle</dt><dd>{{ role }}</dd>{% endif %}
+        {%- if details.format %}<dt>Image</dt><dd>{{ details.format }}{% if details.ratio %}, {{ details.ratio }}{% endif %}</dd>{% endif %}
+        {%- if details.langue %}<dt>Langue</dt><dd>{{ details.langue }}</dd>{% endif %}
+      </dl>
+      {%- if affiche and photos and photos.length %}
+      <div class="fiche-affiche">{% picture affiche, "Affiche de " + titre, "260px", "" %}</div>
+      {%- endif %}
+    </aside>
+  </div>
+
+  {%- if photos and photos.length > 1 %}
+  <section class="wrap photos" aria-label="Photos">
+    <h2>Photos</h2>
+    <div class="photos-grille">
+      {%- for p in photos %}{% if not loop.first %}
+      <figure class="rv"><button type="button" class="zoom" aria-label="Agrandir la photo">{% picture p.image, p.legende or ("Photo de " + titre), "(max-width: 760px) 50vw, 380px", "" %}</button>{% if p.legende %}<figcaption>{{ p.legende }}</figcaption>{% endif %}</figure>
+      {%- endif %}{% endfor %}
+    </div>
+  </section>
+  {%- endif %}
+
+  {%- if festivals and festivals.length %}
+  <section class="wrap bloc">
+    <h2>Festivals</h2>
+    <ul class="liste">{% for x in festivals %}<li>{% if x.lien %}<a href="{{ x.lien }}">{{ x.texte }}</a>{% else %}{{ x.texte }}{% endif %}</li>{% endfor %}</ul>
+  </section>
+  {%- endif %}
+
+  {%- if presse and presse.length %}
+  <section class="wrap bloc">
+    <h2>Presse</h2>
+    <ul class="liste presse">{% for x in presse %}<li><a href="{{ x.lien }}"><span class="src lbl">{{ x.source or (x.lien | hote) }}</span>{{ x.titre }}</a></li>{% endfor %}</ul>
+  </section>
+  {%- endif %}
+
+  {%- if credits and credits.length %}
+  <section class="wrap bloc">
+    <h2>Générique</h2>
+    <dl class="credits">{% for c in credits %}<dt>{{ c.role }}</dt><dd>{% if c.lien %}<a href="{{ c.lien }}">{{ c.nom }}</a>{% else %}{{ c.nom }}{% endif %}</dd>{% endfor %}</dl>
+  </section>
+  {%- endif %}
+
+  {%- set vz = collections.films | voisins(page.url) %}
+  <nav class="wrap voisins" aria-label="Autres films">
+    <a href="{{ vz.prev.url }}" data-g="{{ vz.prev.data.categorie | genre }}"><span class="lbl">← Précédent</span><b>{{ vz.prev.data.titre }}</b></a>
+    <a href="{{ vz.next.url }}" data-g="{{ vz.next.data.categorie | genre }}"><span class="lbl">Suivant →</span><b>{{ vz.next.data.titre }}</b></a>
+  </nav>
+</article>
+
+<dialog class="visionneuse" aria-label="Photo agrandie"><button type="button" class="fermer" aria-label="Fermer">×</button><img alt=""></dialog>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"{{ 'Movie' if g != 'inst' else 'CreativeWork' }}","name":{{ titre | dump | safe }},"director":{"@type":"Person","name":"Olivier Lambert"},"dateCreated":"{{ tri }}","genre":"{{ categorie }}","url":"{{ site.url }}{{ page.url }}"}
+</script>

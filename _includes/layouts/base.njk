@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- set titrePage = (titre + " – " + site.nom) if titre and page.url != "/" else (site.nom + " – Réalisateur") %}
+<title>{{ titrePage }}</title>
+<meta name="description" content="{{ description or site.description }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ titrePage }}">
+<meta property="og:description" content="{{ description or site.description }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+{%- if ogImage %}<meta property="og:image" content="{{ ogImage | absolu(site.url) }}">{% endif %}
+<meta name="theme-color" content="#fffdf7">
+<link rel="icon" href="/assets/img/logo-ol.png">
+<link rel="preload" href="/assets/fonts/figtree-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css">
+{%- block head %}{% endblock %}
+</head>
+<body class="{{ bodyClass }}">
+<a class="sauter" href="#contenu">Aller au contenu</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="Olivier Lambert, accueil">{{ "Olivier Lambert" | initiales | safe }}</a>
+    <nav aria-label="Menu principal">
+      <a href="/#films"{% if page.url == "/" or "/films/" in page.url %} aria-current="page"{% endif %}>Films</a>
+      <a href="/filmographie/"{% if page.url == "/filmographie/" %} aria-current="page"{% endif %}>Filmographie</a>
+      <a href="/a-propos/"{% if page.url == "/a-propos/" %} aria-current="page"{% endif %}>À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+{{ content | safe }}
+</main>
+<footer class="foot" id="contact">
+  <div class="wrap foot-in">
+    <div>
+      <h2>{{ site.contact_titre }}</h2>
+      <p class="foot-mail"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <ul class="foot-liens">
+        <li><a href="{{ site.instagram }}">Instagram</a></li>
+        <li><a href="{{ site.newsletter }}">{{ site.newsletter_nom }}</a></li>
+        <li><a href="{{ site.lumento }}">Lumento</a></li>
+      </ul>
+    </div>
+    <img class="foot-dessin" src="/assets/img/dessin.png" alt="Dessin d’Olivier Lambert, caméra à la main" width="280" height="403" loading="lazy">
+  </div>
+  <div class="wrap foot-bas"><span>© Olivier Lambert {% annee %}</span><span class="bandes" aria-hidden="true"><i class="b-doc"></i><i class="b-fic"></i><i class="b-inst"></i></span></div>
+</footer>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>

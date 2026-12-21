@@ -1,0 +1,16 @@
+{
+  "name": "olivlamb-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site d'Olivier Lambert, réalisateur — olivlamb.fr",
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-img": "^7.1.1",
+    "js-yaml": "^5.6.1"
+  }
+}

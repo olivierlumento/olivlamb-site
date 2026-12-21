@@ -1,0 +1,9 @@
+---
+pagination:
+  data: collections.redirections
+  size: 1
+  alias: film
+permalink: "{{ film.data.ancienne_url }}index.html"
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>{{ film.data.titre }}</title><link rel="canonical" href="{{ site.url }}{{ film.url }}"><meta http-equiv="refresh" content="0; url={{ film.url }}"><meta name="robots" content="noindex"></head><body><p><a href="{{ film.url }}">{{ film.data.titre }}</a></p></body></html>

@@ -1,0 +1,121 @@
+# Configuration de l'outil de mise à jour (Pages CMS — app.pagescms.org)
+media:
+  input: images
+  output: /images
+
+content:
+  - name: films
+    label: Films
+    type: collection
+    path: content/films
+    filename: '{primary}.md'
+    exclude: [films.11tydata.js]
+    view:
+      fields: [titre, annee, categorie, visible]
+      primary: titre
+      sort: [annee, titre]
+      search: [titre, diffusion]
+      default:
+        sort: annee
+        order: desc
+    fields:
+      - { name: titre, label: Titre, type: string, required: true }
+      - name: categorie
+        label: Genre
+        type: select
+        required: true
+        options:
+          values: [Documentaire, Fiction, Institutionnel]
+      - { name: annee, label: Année, type: string, required: true, description: "Ex. 2024, ou 2018–2019 pour une série sur deux ans." }
+      - { name: duree, label: Format, type: string, description: "Ex. 52 min, Court métrage 2’20, Série 4 x 4 min." }
+      - { name: diffusion, label: Diffusion ou client, type: string, description: "Pour un film institutionnel : le client (ex. Fondation Cartier). Sinon : le diffuseur (ex. France 2)." }
+      - { name: role, label: Mon rôle, type: string, default: Auteur-réalisateur, description: "Ex. Auteur-réalisateur, ou Coréalisateur avec Thomas Salva." }
+      - { name: video, label: Lien de la vidéo, type: string, description: "Lien Vimeo ou YouTube (teaser, extrait ou film)." }
+      - { name: affiche, label: Affiche, type: image, description: "Format portrait. Si pas d’affiche, la 1re photo est utilisée avec un bandeau de couleur." }
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        description: "La première photo sert d’image principale de la fiche."
+        fields:
+          - { name: image, label: Photo, type: image }
+          - { name: legende, label: Légende, type: string }
+      - { name: body, label: Résumé, type: rich-text }
+      - { name: prix, label: Prix, type: string, list: true }
+      - name: festivals
+        label: Festivals
+        type: object
+        list: true
+        fields:
+          - { name: texte, label: Festival, type: string }
+          - { name: lien, label: Lien, type: string }
+      - name: presse
+        label: Presse
+        type: object
+        list: true
+        fields:
+          - { name: titre, label: Titre de l’article, type: string }
+          - { name: source, label: Média, type: string }
+          - { name: lien, label: Lien, type: string }
+      - name: credits
+        label: Générique
+        type: object
+        list: true
+        fields:
+          - { name: role, label: Poste, type: string }
+          - { name: nom, label: Nom(s), type: string }
+          - { name: lien, label: Lien, type: string }
+      - name: details
+        label: Détails techniques
+        type: object
+        fields:
+          - { name: format, label: Image, type: string }
+          - { name: ratio, label: Ratio, type: string }
+          - { name: langue, label: Langue, type: string }
+      - { name: visible, label: Afficher sur le site, type: boolean, default: true }
+      - { name: ordre, label: Ordre (si plusieurs films la même année), type: number, description: "Plus petit = affiché en premier. Facultatif." }
+      - { name: ancienne_url, label: Ancienne adresse, type: string, hidden: true }
+
+  - name: a-propos
+    label: À propos
+    type: file
+    path: content/a-propos.md
+    fields:
+      - { name: titre, type: string, hidden: true }
+      - { name: accroche, label: Accroche (une ligne par phrase), type: string, list: true }
+      - { name: portrait, label: Portrait, type: image }
+      - { name: portrait_legende, label: Légende du portrait, type: string }
+      - { name: body, label: Texte, type: rich-text }
+      - name: homonymes
+        label: Homonymes
+        type: object
+        list: true
+        fields:
+          - { name: texte, label: Texte, type: string }
+          - { name: lien, label: Lien, type: string }
+      - name: et_aussi
+        label: Et aussi
+        type: object
+        list: true
+        fields:
+          - { name: texte, label: Texte, type: text }
+          - { name: lien, label: Lien, type: string }
+
+  - name: reglages
+    label: Réglages du site
+    type: file
+    path: _data/site.yml
+    fields:
+      - { name: nom, label: Nom, type: string }
+      - { name: url, label: Adresse du site, type: string }
+      - { name: description, label: Description pour Google, type: text }
+      - { name: accroche, label: Accroche de l’accueil, type: string }
+      - { name: intro, label: Présentation de l’accueil, type: text }
+      - { name: references_titre, label: Titre de la ligne de références, type: string }
+      - { name: references, label: "Références (diffuseurs, clients)", type: string, list: true }
+      - { name: email, label: E-mail de contact, type: string }
+      - { name: instagram, label: Instagram, type: string }
+      - { name: newsletter_nom, label: Nom de la newsletter, type: string }
+      - { name: newsletter, label: Lien de la newsletter, type: string }
+      - { name: lumento, label: Lien Lumento, type: string }
+      - { name: contact_titre, label: Titre du bloc contact, type: string }

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://olivlamb.fr/sitemap.xml

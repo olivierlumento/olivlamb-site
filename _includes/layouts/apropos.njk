@@ -1,0 +1,23 @@
+---
+layout: layouts/base.njk
+---
+<section class="wrap ap">
+  <div class="ap-txt">
+    <h1 class="rv">{{ accroche[0] | initiales | safe }}</h1>
+    {%- for l in accroche %}{% if not loop.first %}<p class="ap-sous rv">{{ l }}</p>{% endif %}{% endfor %}
+    <div class="ap-corps rv">{{ content | safe }}</div>
+    {%- if homonymes and homonymes.length %}
+    <p class="ap-homo rv">Mes homonymes :
+      {%- for h in homonymes %} <a href="{{ h.lien }}">{{ h.texte }}</a>{{ "," if not loop.last else "." }}{% endfor %}</p>
+    {%- endif %}
+  </div>
+  {%- if portrait %}
+  <figure class="ap-portrait rv">{% picture portrait, "Olivier Lambert en tournage", "(max-width: 760px) 92vw, 420px", "", true %}{% if portrait_legende %}<figcaption>{{ portrait_legende }}</figcaption>{% endif %}</figure>
+  {%- endif %}
+</section>
+{%- if et_aussi and et_aussi.length %}
+<section class="wrap ap-aussi">
+  <h2 class="rv">Et aussi</h2>
+  <ul>{% for x in et_aussi %}<li class="rv">{% if x.lien %}<a href="{{ x.lien }}">{{ x.texte }}</a>{% else %}{{ x.texte }}{% endif %}</li>{% endfor %}</ul>
+</section>
+{%- endif %}

@@ -1,0 +1,48 @@
+---
+layout: layouts/base.njk
+bodyClass: accueil
+---
+<section class="wrap hero">
+  <h1 class="rv">{{ site.accroche | initiales | safe }}</h1>
+  <p class="intro rv">{{ site.intro }}</p>
+</section>
+
+<section class="wrap refs rv" aria-label="{{ site.references_titre }}">
+  <span class="lbl">{{ site.references_titre }}</span>
+  {%- for r in site.references %}<span>{{ r }}</span>{% endfor %}
+</section>
+
+<section class="wrap" id="films" aria-label="Films">
+  <div class="filtres" role="group" aria-label="Filtrer par genre">
+    <button type="button" data-f="tout" aria-pressed="true">Tout <small>{{ collections.films.length }}</small></button>
+    <button type="button" data-f="doc" data-g="doc" aria-pressed="false">Documentaire <small>{{ collections.films | compte("doc") }}</small></button>
+    <button type="button" data-f="fic" data-g="fic" aria-pressed="false">Fiction <small>{{ collections.films | compte("fic") }}</small></button>
+    <button type="button" data-f="inst" data-g="inst" aria-pressed="false">Institutionnel <small>{{ collections.films | compte("inst") }}</small></button>
+  </div>
+
+  <div class="affiches">
+  {%- for film in collections.films %}
+    {%- set f = film.data %}
+    {%- set g = f.categorie | genre %}
+    {%- set vis = f.photos[0].image if (f.photos and f.photos.length) else "" %}
+    {%- set prio = loop.index <= 3 %}
+    <a class="affiche rv" href="{{ film.url }}" data-g="{{ g }}">
+      {%- if f.affiche %}
+      <span class="post vraie">{% picture f.affiche, "Affiche de " + f.titre, "(max-width: 560px) 92vw, (max-width: 900px) 46vw, 360px", "post-img", prio %}</span>
+      {%- else %}
+      <span class="post">
+        <span class="tag lbl">{{ f.categorie }}</span>
+        <span class="post-ph">{% picture vis, f.titre, "(max-width: 560px) 92vw, (max-width: 900px) 46vw, 360px", "post-img", prio %}</span>
+        <span class="cart"><span class="by">{{ f.signature }}</span><span class="ttl">{{ f.titre }}</span></span>
+      </span>
+      {%- endif %}
+      <span class="cap"><b>{{ f.annee }}</b><span>{{ f.titre if f.affiche else "" }}{{ " · " if f.affiche }}{{ f.duree }}{% if f.diffusion %} · {{ f.diffusion }}{% endif %}</span></span>
+    </a>
+  {%- endfor %}
+  </div>
+  <p class="voir-filmo rv"><a href="/filmographie/">Toute la filmographie en liste →</a></p>
+</section>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Olivier Lambert","jobTitle":"Auteur-réalisateur","url":"{{ site.url }}","email":"mailto:{{ site.email }}","sameAs":["{{ site.instagram }}","{{ site.newsletter }}"],"worksFor":{"@type":"Organization","name":"Lumento","url":"{{ site.lumento }}"}}
+</script>

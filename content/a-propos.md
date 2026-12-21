@@ -1,0 +1,43 @@
+---
+titre: À propos
+accroche:
+- Je m’appelle Olivier Lambert
+- J’ai appris à surfer dans la Nièvre, à aimer en Australie et à filmer au Tchad.
+- Ou quelque chose comme ça.
+portrait: /images/films/a-propos/JNTP_OL_DSCF6935.jpg
+portrait_legende: Sur le tournage de « Jésus ne tremble pas » à la Maison des Sports de Nevers en juillet 2023 – Photo Vassili Feodoroff
+homonymes:
+- texte: un champion d’escrime
+  lien: https://www.lequipe.fr/fiche/olivier-lambert/52961
+- texte: un comédien voix-off
+  lien: https://www.olivierlambert.fr/
+- texte: un avocat
+  lien: https://www.avocat-olivier-lambert.fr/
+- texte: un spécialiste du marketing web
+  lien: https://www.latranchee.com/u/olivier_lambert
+- texte: un guitariste électroniste
+  lien: https://www.etonnants-voyageurs.com/LAMBERT-Olivier.html
+et_aussi:
+- texte: J’ai co-fondé avec Thomas Salva la société de production Lumento, dont je suis toujours le gérant
+  lien: http://lumento.fr/
+- texte: 'J’ai produit la merveilleuse et largement applaudie (plus de 50 millions de vues cumulées) série d’animation sur la place de l’humain dans l’univers : Une espèce à part avec Arte'
+  lien: https://www.youtube.com/watch?v=stCxLxBMjYA
+- texte: J’ai co-fondé Le 193, lieu de l’image et du partage au Pré Saint-Gervais (93)
+  lien: https://le-193.fr/
+- texte: Lauréat de la Bourse Charles Lescaut en 2009, j’ai présenté les informations pendant 1 an sur RFI
+  lien: http://www1.rfi.fr/pressefr/articles/113/article_742.asp
+- texte: J’ai réalisé des centaines (milliers ?) d’interviews et portraits de personnes plus ou moins connues
+- texte: J’enseigne et interviens dans de nombreuses formations dont Sup de Pub, l’INA ou l’IFP
+  lien: https://www.supdepub.com/
+- texte: Je raffole de toutes les graines et fruits à coque
+---
+
+Fraîchement diplômé en journalisme (Institut français de presse [IFP](http://ifp.assas-universite.fr/fr/formations/offre-de-formation/master-information-communication-parcours-journalisme), Paris II Panthéon-Assas), je suis devenu réalisateur en 2009 avec les portraits documentaires [Brèves de trottoirs](/films/breves-de-trottoirs/) (co-réalisé avec le photographe Thomas Salva).
+
+Depuis, je réalise des documentaires, des fictions et des films de commandes notamment pour les institutions dédiées à l’art et à la culture.
+
+De [la guerre d’Algérie](/films/generations-guerre-dalgerie/) aux [prisons texanes](/films/chasing-bonnie-clyde/), de l’arrivée du [skateboard en campagne](/films/bowl-de-campagne/) à la [maladie de Parkinson](/films/jesus-ne-tremble-pas/), des ateliers d’un [artiste contemporain](/films/a-main-levee/) au garage d’un [athlète amputé](/films/sur-mes-deux-jambes/)…
+
+J’aime raconter l’extraordinaire qui surgit de l’ordinaire. Je me souviens de trop de choses – dates, tenues, parfums – et c’est précisément cette attention aux détails « infra-ordinaires » qui nourrit mes films. Je tente de capter le banal pas banal, l’unique qui touche l’universel et je tire toujours l’espoir du désespoir.
+
+Sur mon vélo pliable, méduses aux pieds, bleu de travail pas bleu sur le dos, j’ai des milliers d’homonymes – un champion d’escrime, un comédien voix-off, un avocat, un spécialiste du marketing web, un guitariste électroniste… – mais, je suis, a priori, le seul à faire des films.

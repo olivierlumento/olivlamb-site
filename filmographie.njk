@@ -1,0 +1,31 @@
+---
+layout: layouts/base.njk
+titre: Filmographie
+description: "Filmographie complète d’Olivier Lambert, auteur-réalisateur : documentaires, fictions et films institutionnels depuis 2009."
+permalink: /filmographie/
+bodyClass: page-filmo
+---
+<section class="wrap hero hero-court">
+  <h1 class="rv">Filmographie</h1>
+  <p class="intro rv">Documentaires, fictions et films institutionnels, du plus récent au plus ancien.</p>
+</section>
+<section class="wrap">
+  <div class="filtres" role="group" aria-label="Filtrer par genre">
+    <button type="button" data-f="tout" aria-pressed="true">Tout <small>{{ collections.films.length }}</small></button>
+    <button type="button" data-f="doc" data-g="doc" aria-pressed="false">Documentaire <small>{{ collections.films | compte("doc") }}</small></button>
+    <button type="button" data-f="fic" data-g="fic" aria-pressed="false">Fiction <small>{{ collections.films | compte("fic") }}</small></button>
+    <button type="button" data-f="inst" data-g="inst" aria-pressed="false">Institutionnel <small>{{ collections.films | compte("inst") }}</small></button>
+  </div>
+  <ol class="filmo">
+  {%- for film in collections.films %}{% set f = film.data %}{% set g = f.categorie | genre %}{% set vis = f.photos[0].image if (f.photos and f.photos.length) else f.affiche %}
+    <li data-g="{{ g }}" class="rv">
+      <a href="{{ film.url }}">
+        <span class="filmo-an">{{ f.annee }}</span>
+        <span class="filmo-img">{% picture vis, "", "200px", "" %}</span>
+        <span class="filmo-txt"><b>{{ f.titre }}</b><span>{{ f.duree }}{% if f.diffusion %} · {{ f.diffusion }}{% endif %} · {{ f.role }}</span></span>
+        <span class="filmo-g lbl"><i></i>{{ f.categorie }}</span>
+      </a>
+    </li>
+  {%- endfor %}
+  </ol>
+</section>
