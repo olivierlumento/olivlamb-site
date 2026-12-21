@@ -1,9 +1,9 @@
 # Réglages généraux du site (modifiables dans Pages CMS → « Réglages du site »)
 nom: Olivier Lambert
 url: https://olivlamb.fr
-description: Olivier Lambert, auteur-réalisateur de documentaires, de fictions et de films pour les institutions culturelles. Paris.
+description: "Il existe des milliers d’Olivier Lambert. Celui-ci fait des films : documentaires, fictions, films sur l’art et la culture. À Paris et où vous voulez."
 accroche: Je m’appelle Olivier Lambert et je fais des films.
-intro: Auteur-réalisateur de documentaires et de fictions. Avec Lumento, ma société de production, je réalise aussi des films pour les institutions culturelles et les marques.
+intro: "Je raconte les gens ordinaires qui font des choses extraordinaires, et l’inverse. En documentaire, en fiction, et sur commande avec Lumento, ma société de production."
 references_titre: Diffusés ou commandés par
 references: []  # vide = ligne masquée sur l’accueil
 email: olivier@lumento.fr
