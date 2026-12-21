@@ -165,6 +165,7 @@ content:
       - { name: references, label: "Références (diffuseurs, clients)", type: string, list: true }
       - { name: email, label: E-mail de contact, type: string }
       - { name: instagram, label: Instagram, type: string }
+      - { name: instagram_texte, label: Texte du lien Instagram, type: string }
       - { name: newsletter_nom, label: Nom de la newsletter, type: string }
       - { name: newsletter, label: Lien de la newsletter, type: string }
       - { name: newsletter_inscription, label: Lien d’inscription à la newsletter, type: string }
