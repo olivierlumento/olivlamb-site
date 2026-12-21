@@ -7,7 +7,7 @@ duree: 18 épisodes de 5 à 10 min
 diffusion: France 3 Paris Île-de-France
 role: Coréalisateur avec Thomas Salva
 video: https://vimeo.com/119768727/ef27e6e214
-affiche: /images/films/breves-de-trottoirs/breves-de-trottoirs-affiche.jpg
+affiche: /images/films/breves-de-trottoirs/breves-de-trottoirs-affiche-oeil.jpg
 photos:
 - image: /images/films/breves-de-trottoirs/05_Elie_02.jpg
 - image: /images/films/breves-de-trottoirs/07_Patrick_01.jpg
