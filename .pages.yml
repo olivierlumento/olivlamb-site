@@ -42,6 +42,12 @@ content:
           - { name: legende, label: Légende, type: string }
       - { name: videos_titre, label: Titre des autres vidéos, type: string, description: "Ex. Génériques animés, Bonus, Making-of. Par défaut : Autres vidéos." }
       - { name: videos_texte, label: Petit texte sous ce titre, type: string, description: "Facultatif. Pour un lien : [texte](https://adresse)." }
+      - name: videos_format
+        label: Format des autres vidéos
+        type: select
+        description: "Vertical pour des capsules au format portrait (réseaux sociaux)."
+        options:
+          values: [horizontal, vertical]
       - name: videos
         label: Autres vidéos
         type: object
