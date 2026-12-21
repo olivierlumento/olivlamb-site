@@ -7,10 +7,12 @@ bodyClass: accueil
   <p class="intro rv">{{ site.intro }}</p>
 </section>
 
+{%- if site.references and site.references.length %}
 <section class="wrap refs rv" aria-label="{{ site.references_titre }}">
   <span class="lbl">{{ site.references_titre }}</span>
   {%- for r in site.references %}<span>{{ r }}</span>{% endfor %}
 </section>
+{%- endif %}
 
 <section class="wrap" id="films" aria-label="Films">
   <div class="filtres" role="group" aria-label="Filtrer par genre">
