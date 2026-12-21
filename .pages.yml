@@ -124,7 +124,7 @@ content:
     type: file
     path: _data/developpement.yml
     fields:
-      - { name: afficher, label: Afficher la section sur l’accueil, type: boolean }
+      - { name: afficher, label: Afficher la section sur la page À propos, type: boolean }
       - { name: titre, label: Titre de la section, type: string }
       - name: projets
         label: Projets

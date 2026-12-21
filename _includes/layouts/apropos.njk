@@ -15,6 +15,22 @@ layout: layouts/base.njk
   <figure class="ap-portrait rv">{% picture portrait, "Olivier Lambert en tournage", "(max-width: 760px) 92vw, 420px", "", true %}{% if portrait_legende %}<figcaption>{{ portrait_legende }}</figcaption>{% endif %}</figure>
   {%- endif %}
 </section>
+{%- if developpement.afficher and developpement.projets and developpement.projets.length %}
+<section class="wrap dev" id="developpement" aria-labelledby="dev-titre">
+  <h2 id="dev-titre" class="rv">{{ developpement.titre or "En développement" }}</h2>
+  <ul class="dev-liste">
+    {%- for p in developpement.projets %}
+    <li class="dev-item rv" data-g="{{ p.genre | genre }}">
+      <p class="dev-format">{{ p.format }}</p>
+      <h3>{{ p.titre }}</h3>
+      {% if p.texte %}<p class="dev-texte">{{ p.texte }}</p>{% endif %}
+      {% if p.statut %}<p class="dev-statut">{{ p.statut }}</p>{% endif %}
+      {% if p.lien %}<p class="dev-lien"><a href="{{ p.lien }}">{{ p.lien_texte or "En savoir plus" }} →</a></p>{% endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}
 {%- if distinctions and distinctions.length %}
 <section class="wrap ap-prix">
   <h2 class="rv">Prix et distinctions</h2>

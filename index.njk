@@ -43,22 +43,6 @@ bodyClass: accueil
   </div>
   <p class="voir-filmo rv"><a href="/filmographie/">Toute la filmographie en liste →</a></p>
 </section>
-{%- if developpement.afficher and developpement.projets and developpement.projets.length %}
-<section class="wrap dev" aria-labelledby="dev-titre">
-  <h2 id="dev-titre" class="rv">{{ developpement.titre or "En développement" }}</h2>
-  <ul class="dev-liste">
-    {%- for p in developpement.projets %}
-    <li class="dev-item rv" data-g="{{ p.genre | genre }}">
-      <p class="dev-format">{{ p.format }}</p>
-      <h3>{{ p.titre }}</h3>
-      {% if p.texte %}<p class="dev-texte">{{ p.texte }}</p>{% endif %}
-      {% if p.statut %}<p class="dev-statut">{{ p.statut }}</p>{% endif %}
-      {% if p.lien %}<p class="dev-lien"><a href="{{ p.lien }}">{{ p.lien_texte or "En savoir plus" }} →</a></p>{% endif %}
-    </li>
-    {%- endfor %}
-  </ul>
-</section>
-{%- endif %}
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Olivier Lambert","jobTitle":"Auteur-réalisateur","url":"{{ site.url }}","email":"mailto:{{ site.email }}","sameAs":["{{ site.instagram }}","{{ site.newsletter }}"],"worksFor":{"@type":"Organization","name":"Lumento","url":"{{ site.lumento }}"}}
