@@ -33,12 +33,12 @@ bodyClass: accueil
       <span class="post vraie">{% picture f.affiche, "Affiche de " + f.titre, "(max-width: 560px) 92vw, (max-width: 900px) 46vw, 360px", "post-img", prio %}</span>
       {%- else %}
       <span class="post">
-        <span class="tag lbl">{{ f.categorie }}</span>
         <span class="post-ph">{% picture vis, f.titre, "(max-width: 560px) 92vw, (max-width: 900px) 46vw, 360px", "post-img", prio %}</span>
         <span class="cart">{% if f.role and f.role != "Auteur-réalisateur" %}<span class="by">{{ f.role }}</span>{% endif %}<span class="ttl">{{ f.titre }}</span></span>
       </span>
       {%- endif %}
-      <span class="cap"><b>{{ f.annee }}</b><span>{{ f.titre if f.affiche else "" }}{{ " · " if f.affiche }}{{ f.duree }}{% if f.diffusion %} · {{ f.diffusion }}{% endif %}</span></span>
+      <span class="cap"><span class="tag lbl">{{ f.categorie }}</span><b>{{ f.annee }}</b></span>
+      <span class="cap2">{% if f.affiche %}<b>{{ f.titre }}</b> · {% endif %}{{ f.duree }}{% if f.diffusion %} · {{ f.diffusion }}{% endif %}</span>
     </a>
   {%- endfor %}
   </div>

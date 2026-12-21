@@ -8,7 +8,8 @@ function resume(inputPath) {
     return m ? m[1] : t.slice(0, 180);
   } catch { return ""; }
 }
-const annee = (a) => { const ys = String(a || "").match(/\d{4}/g); return ys ? Math.max(...ys.map(Number)) : 0; };
+// tri par année de début : 2009–2011 se range en 2009
+const annee = (a) => { const ys = String(a || "").match(/\d{4}/g); return ys ? Math.min(...ys.map(Number)) : 0; };
 
 export default {
   layout: "layouts/film.njk",
