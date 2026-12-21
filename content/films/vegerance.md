@@ -7,7 +7,7 @@ duree: 2'20
 diffusion: Indépendant
 role: Auteur-réalisateur
 video: https://www.youtube.com/watch?v=tkIq_CRHzTw
-affiche: /images/films/vegerance/Clip-path-group-1.png
+affiche: /images/films/vegerance/vegerance-affiche.jpg
 photos:
 - image: /images/films/vegerance/Vegerance_1.jpg
 - image: /images/films/vegerance/Vegerance_2.jpg

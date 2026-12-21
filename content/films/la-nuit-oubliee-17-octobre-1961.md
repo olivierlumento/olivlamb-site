@@ -9,6 +9,8 @@ role: Coréalisateur avec Thomas Salva
 video: https://vimeo.com/71409945
 affiche: /images/films/la-nuit-oubliee-17-octobre-1961/LaNuitOubliee.jpg
 photos:
+- image: /images/films/la-nuit-oubliee-17-octobre-1961/la-nuit-oubliee-bandeau.jpg
+  legende: Visuel de la plateforme documentaire interactive
 - image: /images/films/la-nuit-oubliee-17-octobre-1961/03_LaNuitOubliee_02_0.jpg
   legende: Affiche de la plateforme documentaire interactive
 - image: /images/films/la-nuit-oubliee-17-octobre-1961/03_LaNuitOubliee_03_02.jpg
