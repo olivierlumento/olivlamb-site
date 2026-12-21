@@ -80,6 +80,7 @@ export default function (eleventyConfig) {
     /Olivier Lambert/g,
     '<span class="nw"><span class="ini ini-o" aria-hidden="true"></span><span class="sr">O</span>livier</span> <span class="nw"><span class="ini ini-l" aria-hidden="true"></span><span class="sr">L</span>ambert</span>'
   ));
+  eleventyConfig.addGlobalData("version", () => Date.now().toString(36));
   eleventyConfig.addAsyncShortcode("picture", picture);
   eleventyConfig.addFilter("absolu", (u, base) => (u && !/^https?:/.test(u) ? base.replace(/\/$/, "") + u : u));
 

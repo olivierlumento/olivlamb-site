@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/figtree-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v={{ version }}">
 {%- block head %}{% endblock %}
 </head>
 <body class="{{ bodyClass }}">
@@ -54,6 +54,6 @@
   </div>
   <div class="wrap foot-bas"><span>© Olivier Lambert {% annee %}</span><span class="bandes" aria-hidden="true"><i class="b-doc"></i><i class="b-fic"></i><i class="b-inst"></i></span></div>
 </footer>
-<script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/main.js?v={{ version }}" defer></script>
 </body>
 </html>
