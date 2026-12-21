@@ -22,7 +22,7 @@ bodyClass: page-filmo
       <a href="{{ film.url }}">
         <span class="filmo-an">{{ f.annee }}</span>
         <span class="filmo-img">{% picture vis, "", "200px", "" %}</span>
-        <span class="filmo-txt"><b>{{ f.titre }}</b><span>{{ f.duree }}{% if f.diffusion %} · {{ f.diffusion }}{% endif %} · {{ f.role }}</span></span>
+        <span class="filmo-txt"><b>{{ f.titre }}</b><span>{{ f.duree }}{% if f.diffusion %} · {{ f.diffusion }}{% endif %}{% if f.role and f.role != "Auteur-réalisateur" %} · {{ f.role }}{% endif %}</span></span>
         <span class="filmo-g lbl"><i></i>{{ f.categorie }}</span>
       </a>
     </li>

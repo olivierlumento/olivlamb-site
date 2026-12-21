@@ -22,13 +22,6 @@ credits:
   nom: Olivier Lambert
 - role: Production
   nom: Lumento Films
-details:
-  annee: 2018-2019
-  duree: 4 épisodes de 4 min
-  format: numérique full HD, couleur
-  ratio: '16:9'
-  langue: Français
-  diffusion: Plateformes
 ancienne_url: /films/portraits-de-passionnes/
 visible: true
 ---

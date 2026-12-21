@@ -40,11 +40,6 @@ credits:
   nom: Stéphane Bissières et Raphaël Sibertin-Blanc / Rotary RM
 - role: Production
   nom: Olivier Lambert – Lumento ; Cosme Bongrain – Goodseed
-details:
-  duree: 5 x 3 min
-  format: numérique full HD
-  ratio: 9:16, 4:5 et 1:1
-  langue: Français
 ancienne_url: /films/generations-guerre-dalgerie-les-heritiers/
 visible: true
 ---

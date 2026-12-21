@@ -41,11 +41,6 @@ credits:
   lien: https://chenapans.fr/
 - role: Co-production
   nom: Les Nouveaux Jours – Maël Mainguy, Morgane Carriou – et Lumento – Camille Dhont et Olivier Lambert – France Télévisions – France 3 Occitanie
-details:
-  duree: 77 min et 52 min
-  format: numérique Full HD, couleur
-  ratio: '16:9'
-  langue: Français
 ancienne_url: /films/sur-mes-deux-jambes/
 visible: true
 ---

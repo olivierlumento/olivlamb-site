@@ -64,11 +64,6 @@ credits:
   nom: Thomas Salva
 - role: Production
   nom: Darjeeling – Marc Lustigman et Noam Roubah – avec France 3 Paris Île-de-France
-details:
-  duree: 18 épisodes de 5 à 10 min
-  format: numérique full HD, couleur
-  ratio: '16:9'
-  langue: Français
 ancienne_url: /films/breves-de-trottoirs/
 visible: true
 ---

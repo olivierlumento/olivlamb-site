@@ -69,11 +69,6 @@ credits:
   nom: Tom Cluzeau
 - role: Production
   nom: Lumento – Olivier Lambert et Camille Dhont pour le Musée Français de la Carte à Jouer, le Département des Hauts-de-Seine et la Fondation Dubuffet
-details:
-  duree: 25 min
-  format: numérique full HD, couleur
-  ratio: '16:9'
-  langue: Français
 ancienne_url: /films/issy-la-tour-aux-figures/
 visible: true
 ---

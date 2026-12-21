@@ -78,11 +78,6 @@ credits:
 - role: Production
   nom: Lumento – Camille Dhont et Olivier Lambert
   lien: https://lumento.fr/
-details:
-  duree: 2’20 min
-  format: numérique 2K, couleur
-  ratio: 2,39:1
-  langue: Français
 ancienne_url: /films/vegerance/
 visible: true
 ---

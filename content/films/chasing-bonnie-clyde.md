@@ -97,11 +97,6 @@ credits:
   nom: Arnaud Desjardins – Femme Fatale
 - role: Production
   nom: Lumento
-details:
-  duree: 87 et 52 min
-  format: numérique 2K, couleur
-  ratio: '16:9'
-  langue: Anglais
 ancienne_url: /films/chasing-bonnie-clyde/
 visible: true
 ---

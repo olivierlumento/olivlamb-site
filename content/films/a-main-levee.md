@@ -54,11 +54,6 @@ credits:
   nom: Charles-Henri Paysan
 - role: Co-production
   nom: Les Nouveaux Jours – Maël Mainguy, Morgane Carriou – et Lumento – Camille Dhont et Olivier Lambert – France Télévisions – France 3 Pays de la Loire – Olivier Brumelot – avec le soutien de la Fondation Cartier pour l’art contemporain
-details:
-  duree: 52 min
-  format: numérique full HD, couleur
-  ratio: '16:9'
-  langue: Français
 ancienne_url: /films/a-main-levee-2/
 visible: true
 ---

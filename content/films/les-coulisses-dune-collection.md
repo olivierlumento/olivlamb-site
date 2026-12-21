@@ -26,13 +26,6 @@ credits:
   nom: Olivier Lambert & Thomas Salva
 - role: Production
   nom: Lumento Films
-details:
-  annee: '2017'
-  duree: 5 épisodes de 5 min
-  format: numérique full HD, couleur
-  ratio: '16:9'
-  langue: Français
-  diffusion: Plateformes
 ancienne_url: /films/les-coulisses-dune-collection/
 visible: true
 ---

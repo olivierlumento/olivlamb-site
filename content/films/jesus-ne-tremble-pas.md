@@ -97,11 +97,6 @@ credits:
   nom: Maxime Parguel
 - role: Production
   nom: Goodseed – Cosme Bongrain
-details:
-  duree: 21’45 min
-  format: numérique Full HD, couleur
-  ratio: '16:9'
-  langue: Français
 ancienne_url: /films/jesus-ne-tremble-pas/
 visible: true
 ---

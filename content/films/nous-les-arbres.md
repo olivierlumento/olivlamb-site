@@ -36,13 +36,6 @@ credits:
   nom: Olivier Lambert
 - role: Production
   nom: Lumento Films
-details:
-  annee: '2019'
-  duree: 6 épisodes de 6 min
-  format: numérique full HD, couleur
-  ratio: '16:9'
-  langue: Français
-  diffusion: Plateformes
 ancienne_url: /films/nous-les-arbres/
 visible: true
 ---

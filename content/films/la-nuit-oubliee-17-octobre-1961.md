@@ -86,15 +86,6 @@ credits:
   nom: EMI, Hecube, Adlibris et L’Esprit du Monde
 - role: Soutiens
   nom: Avec le soutien du CNC et de 147 contributeurs sur KissKissBankBank
-details:
-  texte:
-  - Plateforme documentaire interactive développée avec l’outil 3WDOC en HTML5 avec 20 films et interviews inédites.
-  - 'La navigation se fait par cercles concentriques – du plus près au plus loin de la manifestation du 17 octobre 1961 – en 5 parties :'
-  - '1/ dans la manif : ils ont vécu la répression sanglante'
-  - '2/ en coulisses : derrière le massacre, les jeux de pouvoir'
-  - '3/ un jour dans la guerre d’Algérie : les dates pour comprendre'
-  - '4/ se souvenir : fouiller le passé, retrouver les traces'
-  - 5/ archives
 ancienne_url: /films/la-nuit-oubliee-17-octobre-1961/
 visible: true
 ---

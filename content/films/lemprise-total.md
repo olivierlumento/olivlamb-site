@@ -30,13 +30,6 @@ credits:
   nom: Olivier Lambert
 - role: Production
   nom: Lumento Films
-details:
-  annee: '2021'
-  duree: 4 épisodes de 20 min
-  format: numérique full HD, couleur
-  ratio: '16:9'
-  langue: Français
-  diffusion: Plateformes
 ancienne_url: /films/lemprise-total/
 visible: true
 ---

@@ -8,7 +8,7 @@ layout: layouts/base.njk
   <header class="wrap film-tete">
     <p class="film-sur"><span class="tag lbl">{{ categorie }}</span><span class="film-an">{{ annee }}</span></p>
     <h1>{{ titre }}</h1>
-    <p class="film-meta">{{ signature }}{% if duree %} · {{ duree }}{% endif %}{% if diffusion %} · {{ diffusion }}{% endif %}</p>
+    {%- set meta = [duree, diffusion] | select | join(" · ") %}{% if meta %}<p class="film-meta">{{ meta }}</p>{% endif %}
   </header>
 
   <div class="wrap">
@@ -34,9 +34,7 @@ layout: layouts/base.njk
         {%- if duree %}<dt>Format</dt><dd>{{ duree }}</dd>{% endif %}
         {%- if diffusion %}<dt>{{ "Client" if g == "inst" else "Diffusion" }}</dt><dd>{{ diffusion }}</dd>{% endif %}
         <dt>Année</dt><dd>{{ annee }}</dd>
-        {%- if role %}<dt>Rôle</dt><dd>{{ role }}</dd>{% endif %}
-        {%- if details.format %}<dt>Image</dt><dd>{{ details.format }}{% if details.ratio %}, {{ details.ratio }}{% endif %}</dd>{% endif %}
-        {%- if details.langue %}<dt>Langue</dt><dd>{{ details.langue }}</dd>{% endif %}
+        {%- if role and role != "Auteur-réalisateur" %}<dt>Rôle</dt><dd>{{ role }}</dd>{% endif %}
       </dl>
       {%- if affiche and photos and photos.length %}
       <div class="fiche-affiche">{% picture affiche, "Affiche de " + titre, "260px", "" %}</div>

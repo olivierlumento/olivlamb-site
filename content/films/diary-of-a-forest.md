@@ -26,11 +26,6 @@ credits:
   nom: Raphaël Bigaud
 - role: Production
   nom: Lumento – Camille Dhont et Olivier Lambert pour la Fondation Cartier pour l’art contemporain et la Triennale Milano
-details:
-  duree: 14’35 min
-  format: numérique full HD, couleur
-  ratio: '16:9'
-  langue: Français, Espagnol, Yanomami, Anglais
 ancienne_url: /films/diary-of-a-forest/
 visible: true
 ---

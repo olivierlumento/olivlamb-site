@@ -54,11 +54,6 @@ credits:
   nom: Thomas Salva
 - role: Production
   nom: Darjeeling – Marc Lustigman et Noam Roubah – pour GQmagazine.fr
-details:
-  duree: 10 épisodes de 2 min
-  format: numérique full HD, couleur
-  ratio: '16:9'
-  langue: Français
 ancienne_url: /films/breves-de-cannes/
 visible: true
 ---
