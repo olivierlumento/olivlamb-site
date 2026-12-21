@@ -1,37 +1,49 @@
 ---
 titre: À propos
 accroche:
-- Je m’appelle Olivier Lambert
-- J’ai appris à surfer dans la Nièvre, à aimer en Australie et à filmer au Tchad.
-- Ou quelque chose comme ça.
+  - Je m’appelle Olivier Lambert, je suis réalisateur.
+  - >-
+    J’ai appris à surfer dans la Nièvre, à aimer en Australie et à filmer au
+    Tchad.
+  - Ou quelque chose comme ça.
 portrait: /images/films/a-propos/JNTP_OL_DSCF6935.jpg
-portrait_legende: Sur le tournage de « Jésus ne tremble pas » à la Maison des Sports de Nevers en juillet 2023 – Photo Vassili Feodoroff
-homonymes:
-- texte: un champion d’escrime
-  lien: https://www.lequipe.fr/fiche/olivier-lambert/52961
-- texte: un comédien voix-off
-  lien: https://www.olivierlambert.fr/
-- texte: un avocat
-  lien: https://www.avocat-olivier-lambert.fr/
-- texte: un spécialiste du marketing web
-  lien: https://www.latranchee.com/u/olivier_lambert
-- texte: un guitariste électroniste
-  lien: https://www.etonnants-voyageurs.com/LAMBERT-Olivier.html
+portrait_legende: >-
+  Sur le tournage de « Jésus ne tremble pas » à la Maison des Sports de Nevers
+  en juillet 2023 – Photo Vassili Feodoroff
 et_aussi:
-- texte: J’ai co-fondé avec Thomas Salva la société de production Lumento, dont je suis toujours le gérant
-  lien: http://lumento.fr/
-- texte: 'J’ai produit la merveilleuse et largement applaudie (plus de 50 millions de vues cumulées) série d’animation sur la place de l’humain dans l’univers : Une espèce à part avec Arte'
-  lien: https://www.youtube.com/watch?v=stCxLxBMjYA
-- texte: J’ai co-fondé Le 193, lieu de l’image et du partage au Pré Saint-Gervais (93)
-  lien: https://le-193.fr/
-- texte: Lauréat de la Bourse Charles Lescaut en 2009, j’ai présenté les informations pendant 1 an sur RFI
-  lien: http://www1.rfi.fr/pressefr/articles/113/article_742.asp
-- texte: J’ai réalisé des centaines (milliers ?) d’interviews et portraits de personnes plus ou moins connues
-- texte: J’enseigne et interviens dans de nombreuses formations dont Sup de Pub, l’INA ou l’IFP
-  lien: https://www.supdepub.com/
-- texte: Je raffole de toutes les graines et fruits à coque
+  - texte: >-
+      Avec le succès de nos Brèves de Trottoirs réalisées avec Thomas Salva,
+      nous avons reçu nos premières demandes de film de commande dès 2010. En
+      2012, nous avons créé Lumento, notre société de production. J'en suis
+      toujours le gérant majoritaire et responsable.
+    lien: http://lumento.fr/
+  - texte: >-
+      J’ai produit la merveilleuse et largement applaudie (plus de 50 millions
+      de vues cumulées) série d’animation sur la place de l’humain dans
+      l’univers : Une espèce à part avec Arte.tv.
+    lien: https://www.youtube.com/watch?v=stCxLxBMjYA
+  - texte: >-
+      En 2019, j’ai co-fondé Le 193, lieu de l’image et du partage au Pré
+      Saint-Gervais (93), avec une bande de copains dont Pierre Morel, Cyril
+      Marcilhacy ou Jean-Philippe Gras. 
+    lien: https://le-193.fr/
+  - texte: >-
+      En mai 2009, à la sortie de mon école de journalisme (IFP, Paris 2
+      Panthéon-Assas), j'ai remporté la Bourse Charles Lescaut RFI. Pendant 1
+      an, de septembre 2009 à septembre 2010, j’ai présenté les informations au
+      micro de RFI.
+    lien: http://www1.rfi.fr/pressefr/articles/113/article_742.asp
+  - texte: >-
+      J’ai réalisé des centaines (milliers ?) d’interviews et portraits de
+      personnes plus ou moins connues, artistes, hommes politiques, jeunes
+      espoirs du sport, maraîchers, bénévoles d'associations, élèves de
+      primaire.
+  - texte: >-
+      J’enseigne et interviens dans de nombreuses formations dont Sup de Pub,
+      l’INA ou l’IFP.
+    lien: https://www.supdepub.com/
+  - texte: "Je raffole de toutes les graines et fruits à coque. "
 ---
-
 Fraîchement diplômé en journalisme (Institut français de presse [IFP](http://ifp.assas-universite.fr/fr/formations/offre-de-formation/master-information-communication-parcours-journalisme), Paris II Panthéon-Assas), je suis devenu réalisateur en 2009 avec les portraits documentaires [Brèves de trottoirs](/films/breves-de-trottoirs/) (co-réalisé avec le photographe Thomas Salva).
 
 Depuis, je réalise des documentaires, des fictions et des films de commandes notamment pour les institutions dédiées à l’art et à la culture.
@@ -40,4 +52,4 @@ De [la guerre d’Algérie](/films/generations-guerre-dalgerie/) aux [prisons te
 
 J’aime raconter l’extraordinaire qui surgit de l’ordinaire. Je me souviens de trop de choses – dates, tenues, parfums – et c’est précisément cette attention aux détails « infra-ordinaires » qui nourrit mes films. Je tente de capter le banal pas banal, l’unique qui touche l’universel et je tire toujours l’espoir du désespoir.
 
-Sur mon vélo pliable, méduses aux pieds, bleu de travail pas bleu sur le dos, j’ai des milliers d’homonymes – un champion d’escrime, un comédien voix-off, un avocat, un spécialiste du marketing web, un guitariste électroniste… – mais, je suis, a priori, le seul à faire des films.
+Sur mon vélo pliable, méduses aux pieds, bleu de travail pas bleu sur le dos, j’ai des milliers d’homonymes – un [champion d’escrime](https://www.lequipe.fr/fiche/olivier-lambert/52961), un [comédien voix-off](https://www.olivierlambert.fr/), un [avocat](https://www.avocat-olivier-lambert.fr/), un [spécialiste du marketing web](https://www.latranchee.com/u/olivier_lambert), un [guitariste électroniste](https://www.etonnants-voyageurs.com/LAMBERT-Olivier.html)… – mais, je suis, a priori, le seul à faire des films.
