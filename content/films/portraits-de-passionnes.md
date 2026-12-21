@@ -7,7 +7,7 @@ duree: 4 x 4 min
 diffusion: Audi France
 role: Auteur-réalisateur
 video: https://www.youtube.com/watch?v=sxMdOC8TQbA
-affiche: /images/films/portraits-de-passionnes/audi-1.jpg
+affiche: /images/films/portraits-de-passionnes/portraits-de-passionnes-affiche.jpg
 photos:
 - image: /images/films/portraits-de-passionnes/Capture-decran-2026-08-19-a-12.30.24.jpg
 - image: /images/films/portraits-de-passionnes/Capture-decran-2026-08-19-a-12.31.16.jpg

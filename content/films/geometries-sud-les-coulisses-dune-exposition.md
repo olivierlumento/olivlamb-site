@@ -7,7 +7,7 @@ duree: 5 x 5 min
 diffusion: Fondation Cartier pour l’art contemporain
 role: Coréalisateur avec Simon Depardon
 video: https://www.youtube.com/watch?v=jmKvhsQ_xXo
-affiche: /images/films/geometries-sud-les-coulisses-dune-exposition/geoetries-sud.jpg
+affiche: /images/films/geometries-sud-les-coulisses-dune-exposition/geometries-sud-affiche.jpg
 photos:
 - image: /images/films/geometries-sud-les-coulisses-dune-exposition/Capture-decran-2026-08-19-a-12.12.42.jpg
 - image: /images/films/geometries-sud-les-coulisses-dune-exposition/Capture-decran-2026-08-19-a-12.13.06.jpg

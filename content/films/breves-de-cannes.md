@@ -7,7 +7,7 @@ duree: 10 x 2 min
 diffusion: GQmagazine.fr
 role: Coréalisateur avec Thomas Salva
 video: https://www.youtube.com/watch?v=2ZHAGKLm338
-affiche: /images/films/breves-de-cannes/Affiche_Breves-de-Cannes.jpg
+affiche: /images/films/breves-de-cannes/breves-de-cannes-affiche.jpg
 photos:
 - image: /images/films/breves-de-cannes/BdC_Post1_01.jpg
   legende: Générique de la série Brèves de Cannes
