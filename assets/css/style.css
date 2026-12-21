@@ -60,7 +60,8 @@ h1, h2, h3 { font-weight: 900; letter-spacing: -.03em; line-height: .98; margin:
 .filtres button { font: inherit; font-weight: 800; font-size: 12.5px; letter-spacing: .09em; text-transform: uppercase; color: var(--ink); background: transparent; border: 2px solid var(--ink); padding: 9px 13px; cursor: pointer; transition: opacity .2s, transform .2s; }
 .filtres button small { font-size: 11px; opacity: .6; margin-left: 3px; }
 .filtres button[data-g] { border-color: var(--c); background: var(--c); color: var(--on); }
-.filtres button[aria-pressed="false"][data-g] { opacity: .4; }
+.filtres button[aria-pressed="false"][data-g] { background: transparent; color: var(--ink); }
+.filtres button[aria-pressed="false"][data-g]:hover { background: var(--c); color: var(--on); }
 .filtres button[data-f="tout"][aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 .filtres.actif button[data-g][aria-pressed="true"] { opacity: 1; }
 [data-filtre="doc"] [data-g]:not([data-g="doc"]):is(.affiche, .filmo li),

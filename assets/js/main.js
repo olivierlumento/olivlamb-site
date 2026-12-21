@@ -2,8 +2,8 @@
 document.documentElement.classList.add("js");
 
 // En-tête : filet au défilement
-const top = document.querySelector(".top");
-const onScroll = () => top && top.classList.toggle("scrolle", window.scrollY > 8);
+const entete = document.querySelector(".top");
+const onScroll = () => entete && entete.classList.toggle("scrolle", window.scrollY > 8);
 addEventListener("scroll", onScroll, { passive: true }); onScroll();
 
 // Apparition douce
