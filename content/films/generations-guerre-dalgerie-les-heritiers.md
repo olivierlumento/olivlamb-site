@@ -6,7 +6,7 @@ ordre: 6
 duree: 5 x 3 min
 diffusion: Arte.tv
 role: Auteur-réalisateur
-affiche: /images/films/generations-guerre-dalgerie-les-heritiers/heritiers-affiche-diffusees.jpg
+affiche: /images/films/generations-guerre-dalgerie-les-heritiers/heritiers-affiche-sourires.jpg
 photos:
 - image: /images/films/generations-guerre-dalgerie-les-heritiers/GGA_decor.jpg
 videos_titre: Les capsules
