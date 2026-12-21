@@ -15,6 +15,12 @@ layout: layouts/base.njk
   <figure class="ap-portrait rv">{% picture portrait, "Olivier Lambert en tournage", "(max-width: 760px) 92vw, 420px", "", true %}{% if portrait_legende %}<figcaption>{{ portrait_legende }}</figcaption>{% endif %}</figure>
   {%- endif %}
 </section>
+{%- if distinctions and distinctions.length %}
+<section class="wrap ap-prix">
+  <h2 class="rv">Prix et distinctions</h2>
+  <ul>{% for x in distinctions %}<li class="rv"><span class="ap-prix-an">{{ x.annee }}</span><span><b>{% if x.lien %}<a href="{{ x.lien }}">{{ x.film }}</a>{% else %}{{ x.film }}{% endif %}</b> {{ x.texte }}</span></li>{% endfor %}</ul>
+</section>
+{%- endif %}
 {%- if et_aussi and et_aussi.length %}
 <section class="wrap ap-aussi">
   <h2 class="rv">Et aussi</h2>

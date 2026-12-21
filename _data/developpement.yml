@@ -1,0 +1,23 @@
+afficher: false
+titre: En développement
+projets:
+  - titre: Champion·s
+    genre: Fiction
+    format: Court-métrage · comédie, 15 min
+    texte: Un huis clos dans une salle de spermogramme, avec Pablo Pauly, Louise Massin et Philippe Rebbot.
+    statut: Tournage en 2027
+  - titre: Première vague
+    genre: Fiction
+    format: Premier long-métrage
+    texte: 1993. Théo, 14 ans, n’a jamais vu l’océan. Au cœur de la diagonale du vide, il s’entraîne sur la moquette bleue de sa chambre pour devenir surfeur professionnel.
+    statut: En écriture · sélectionné à Clap de Paname
+  - titre: Carrer, café de caractères
+    genre: Documentaire
+    format: Documentaire long-métrage
+    texte: À Chaulgnes, dans la Nièvre, le café de mon village d’enfance rouvre ses portes.
+    statut: Repérages
+  - titre: Déception d’amour
+    genre: Documentaire
+    format: Documentaire long-métrage
+    texte: Une enquête gonzo sur la création autoproduite, à la recherche d’un musicien qui n’a fait qu’un seul disque.
+    statut: En écriture

@@ -102,6 +102,15 @@ content:
         fields:
           - { name: texte, label: Texte, type: string }
           - { name: lien, label: Lien, type: string }
+      - name: distinctions
+        label: Prix et distinctions
+        type: object
+        list: true
+        fields:
+          - { name: annee, label: Année, type: string }
+          - { name: film, label: Film, type: string }
+          - { name: lien, label: Lien vers la fiche (facultatif), type: string }
+          - { name: texte, label: Texte, type: string }
       - name: et_aussi
         label: Et aussi
         type: object
@@ -109,6 +118,30 @@ content:
         fields:
           - { name: texte, label: Texte, type: text }
           - { name: lien, label: Lien, type: string }
+
+  - name: developpement
+    label: En développement
+    type: file
+    path: _data/developpement.yml
+    fields:
+      - { name: afficher, label: Afficher la section sur l’accueil, type: boolean }
+      - { name: titre, label: Titre de la section, type: string }
+      - name: projets
+        label: Projets
+        type: object
+        list: true
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - name: genre
+            label: Genre
+            type: select
+            options:
+              values: [Documentaire, Fiction, Institutionnel]
+          - { name: format, label: Format, type: string }
+          - { name: texte, label: Une ou deux phrases, type: text }
+          - { name: statut, label: Où en est le projet, type: string }
+          - { name: lien, label: Lien (facultatif, ex. collecte), type: string }
+          - { name: lien_texte, label: Texte du lien, type: string }
 
   - name: reglages
     label: Réglages du site

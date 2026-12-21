@@ -10,6 +10,34 @@ portrait: /images/films/a-propos/JNTP_OL_DSCF6935.jpg
 portrait_legende: >-
   Sur le tournage de « Jésus ne tremble pas » à la Maison des Sports de Nevers
   en juillet 2023 – Photo Vassili Feodoroff
+distinctions:
+  - annee: 2022–2026
+    film: Jésus ne tremble pas
+    lien: /films/jesus-ne-tremble-pas/
+    texte: Diffusé sur France 2, lauréat du concours « La main sur l’épaule », plus de 20 sélections et 6 prix en festivals
+  - annee: 2023–2024
+    film: Sur mes deux jambes
+    lien: /films/sur-mes-deux-jambes/
+    texte: 3 prix et 27 sélections en festivals pour la première version, « Objectif 3000 m »
+  - annee: '2021'
+    film: Lune de miel
+    texte: Lauréat de l’Atelier Claude Miller et résidence d’écriture au Groupe Ouest pour ce scénario de long-métrage
+  - annee: '2019'
+    film: Bowl de campagne
+    lien: /films/bowl-de-campagne/
+    texte: Meilleur court documentaire skate au Paris Surf & Skate Film Festival
+  - annee: '2016'
+    film: Chasing Bonnie & Clyde
+    lien: /films/chasing-bonnie-clyde/
+    texte: Meilleur documentaire au Cinema on the Bayou et 4 autres prix internationaux
+  - annee: '2011'
+    film: La Nuit oubliée – 17 octobre 1961
+    lien: /films/la-nuit-oubliee-17-octobre-1961/
+    texte: Grand Prix du Jury du WebTV Festival de La Rochelle et Prix de l’inattendu Historia
+  - annee: '2011'
+    film: Brèves de trottoirs
+    lien: /films/breves-de-trottoirs/
+    texte: Webby Award de la meilleure série documentaire en ligne, « l’Oscar de l’Internet »
 et_aussi:
   - texte: >-
       Avec le succès de nos Brèves de Trottoirs réalisées avec Thomas Salva,

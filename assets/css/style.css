@@ -166,6 +166,13 @@ h1, h2, h3 { font-weight: 900; letter-spacing: -.03em; line-height: .98; margin:
 .ap-homo { font-size: 16px; color: var(--soft); max-width: 62ch; }
 .ap-portrait { margin: 0; position: sticky; top: 90px; }
 .ap-portrait figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; line-height: 1.4; }
+.ap-prix { padding-top: clamp(32px, 5vw, 64px); }
+.ap-prix h2 { font-size: clamp(26px, 3vw, 38px); margin-bottom: 18px; }
+.ap-prix ul { list-style: none; margin: 0; padding: 0; }
+.ap-prix li { display: grid; grid-template-columns: 7.5em 1fr; gap: 18px; border-top: 1px solid var(--rule); padding: 13px 0; font-size: 16.5px; line-height: 1.45; }
+.ap-prix-an { font-weight: 800; color: var(--muted); font-variant-numeric: tabular-nums; }
+.ap-prix b a { color: inherit; }
+@media (max-width: 560px) { .ap-prix li { grid-template-columns: 1fr; gap: 2px; } }
 .ap-aussi { padding-top: clamp(32px, 5vw, 64px); }
 .ap-aussi h2 { font-size: clamp(26px, 3vw, 38px); margin-bottom: 18px; }
 .ap-aussi ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 32px; }
@@ -175,6 +182,16 @@ h1, h2, h3 { font-weight: 900; letter-spacing: -.03em; line-height: .98; margin:
 .ap-aussi li:nth-child(3n)::before { background: var(--inst); }
 
 /* Pied de page */
+.dev { padding-top: clamp(40px, 6vw, 80px); }
+.dev h2 { font-size: clamp(26px, 3vw, 38px); margin-bottom: 18px; }
+.dev-liste { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.dev-item { border-top: 6px solid var(--c); background: rgba(0,0,0,.025); padding: 18px 20px 20px; }
+.dev-item h3 { font-size: 24px; font-weight: 900; letter-spacing: -.02em; margin: 2px 0 8px; }
+.dev-format { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c-txt); }
+.dev-texte { margin: 0 0 10px; line-height: 1.5; }
+.dev-statut { margin: 0; font-size: 14.5px; color: var(--muted); }
+.dev-lien { margin: 8px 0 0; font-weight: 700; }
+@media (max-width: 760px) { .dev-liste { grid-template-columns: 1fr; } }
 .nl { margin: 22px 0 18px; padding: 18px 20px; border-left: 6px solid var(--docu); background: rgba(0,0,0,.03); max-width: 520px; }
 .nl-titre { margin: 0; font-weight: 800; font-size: 18px; }
 .nl-texte { margin: 4px 0 14px; color: var(--muted); font-size: 15.5px; line-height: 1.45; }

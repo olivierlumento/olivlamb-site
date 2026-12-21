@@ -46,3 +46,5 @@ visible: true
 ---
 
 Depuis son amputation en 1984, Jérôme porte un rêve fou : créer une prothèse de sport accessible – en coût et en usage – pour permettre à tous les amputés de membres inférieurs de se remettre facilement à l’activité physique. Jusqu’au jour où des élèves ingénieurs à Albi s’emparent de son idée, et imaginent un prototype…
+
+Une première version, *Sur mes deux jambes : objectif 3000 m* (32 min), réalisée avec Salomon, a reçu 3 prix et 27 sélections en festivals en 2023 et 2024.

@@ -21,11 +21,20 @@ photos:
 - image: /images/films/jesus-ne-tremble-pas/JNTP_00.jpg
   legende: Jésus (Bastien Ughetto) réalise sa figure le « Jésus » les bras en croix
 prix:
+- Prix de la jeune création (meilleur premier film) – Festival du court-métrage au Pays de Gabin 2026, Mériel (France)
+- Meilleure image pour Pauline Sicard – Les Éclats d’Écran 2026, Rueil-Malmaison (France)
 - Meilleure cinématographie – Atlanta French Film Festival 2026, Atlanta (USA)
 - Meilleur acteur pour Bastien Ughetto – SMR13 2025, Saint-Mitre-les-Remparts (France)
 - Prix du jury – San Diego French Film Festival 2025, San Diego (USA)
 - Prix du public – soirée Maison du Film x Ocirp « La main sur l’épaule » 2024 (France)
+- Lauréat du concours de scénario « La main sur l’épaule » 2022 – Fondation OCIRP x La Maison du Film
+- Finaliste du concours de scénario – Festival du cinéma de Brive, Rencontres du moyen métrage
 festivals:
+- texte: Lublin Film Festival, 20e édition (2026) – Lublin, Pologne
+- texte: Festival du court-métrage au Pays de Gabin, 14e édition (2026) – Mériel, France
+- texte: Overcome Film Festival 2026 – USA
+- texte: Les Éclats d’Écran 2026 – Rueil-Malmaison, France
+- texte: Festival international Cinéma en Liberté, 15e édition (2026) – Toulon, France
 - texte: Fête du court-métrage 2026, programme « Fais-moi rire » – France
 - texte: Atlanta French Film Festival 2026 – Atlanta, USA
 - texte: Orry Film Festival, 5e édition (2026) – Orry-la-Ville, France
