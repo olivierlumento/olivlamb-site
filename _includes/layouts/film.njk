@@ -53,6 +53,18 @@ layout: layouts/base.njk
   </section>
   {%- endif %}
 
+  {%- if videos and videos.length %}
+  <section class="wrap bloc" aria-label="Vidéos">
+    <h2>{{ videos_titre or "Autres vidéos" }}</h2>
+    {%- if videos_texte %}<p class="videos-intro">{{ videos_texte | md | safe }}</p>{% endif %}
+    <div class="videos-grille">
+      {%- for x in videos %}{% set vv = x.lien | video %}{% if vv and vv.embed %}
+      <figure class="rv"><div class="cadre"><iframe src="{{ vv.embed | replace("autoplay=1&", "") }}" title="{{ x.titre or titre }}" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>{% if x.titre %}<figcaption>{{ x.titre }}</figcaption>{% endif %}</figure>
+      {%- endif %}{% endfor %}
+    </div>
+  </section>
+  {%- endif %}
+
   {%- if festivals and festivals.length %}
   <section class="wrap bloc">
     <h2>Festivals</h2>

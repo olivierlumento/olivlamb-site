@@ -40,6 +40,16 @@ content:
         fields:
           - { name: image, label: Photo, type: image }
           - { name: legende, label: Légende, type: string }
+      - { name: videos_titre, label: Titre des autres vidéos, type: string, description: "Ex. Génériques animés, Bonus, Making-of. Par défaut : Autres vidéos." }
+      - { name: videos_texte, label: Petit texte sous ce titre, type: string, description: "Facultatif. Pour un lien : [texte](https://adresse)." }
+      - name: videos
+        label: Autres vidéos
+        type: object
+        list: true
+        description: "Vidéos en plus de la principale, affichées en grille sous les photos."
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: lien, label: Lien Vimeo ou YouTube, type: string }
       - { name: body, label: Résumé, type: rich-text }
       - { name: prix, label: Prix, type: string, list: true }
       - name: festivals

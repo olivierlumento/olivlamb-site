@@ -189,6 +189,15 @@ h1, h2, h3 { font-weight: 900; letter-spacing: -.03em; line-height: .98; margin:
 .js .rv { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
 .js .rv.in { opacity: 1; transform: none; }
 
+.videos-intro { margin: -6px 0 16px; color: var(--muted); }
+.videos-intro a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.videos-grille { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.videos-grille figure { margin: 0; }
+.videos-grille .cadre { aspect-ratio: 16 / 9; background: #111; }
+.videos-grille iframe { display: block; width: 100%; height: 100%; border: 0; }
+.videos-grille figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
+@media (max-width: 560px) { .videos-grille { grid-template-columns: 1fr; } }
+
 @media (max-width: 900px) {
   .affiches { grid-template-columns: repeat(2, 1fr); }
   .film-corps { grid-template-columns: 1fr; }

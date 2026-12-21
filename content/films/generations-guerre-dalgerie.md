@@ -17,6 +17,17 @@ photos:
 - image: /images/films/generations-guerre-dalgerie/FEO_8376.jpg
 - image: /images/films/generations-guerre-dalgerie/FEO_8290.jpg
 - image: /images/films/generations-guerre-dalgerie/FEO_8366.jpg
+videos_titre: Génériques animés
+videos_texte: "Titres et animations de [Laurindo Feliciano](https://laurindofeliciano.com/generations-guerres-dalgerie), directeur artistique de la série."
+videos:
+- titre: Générique 1
+  lien: https://vimeo.com/691028392/490334efa9
+- titre: Générique 2
+  lien: https://vimeo.com/691043845/dd05d0bf1d
+- titre: Générique 3
+  lien: https://vimeo.com/691061795/f79403ef16
+- titre: Générique 4
+  lien: https://vimeo.com/691076872/7c55a088de
 presse:
 - titre: 'Guerre d’Algérie : « Discutons pour sortir du traumatisme », exhorte le réalisateur Olivier Lambert'
   source: France Info

@@ -10,6 +10,7 @@ Chaque modification enregistrée est publiée automatiquement en 1 à 3 minutes.
 3. Conseillé : **Format** (ex. 52 min), **Diffusion ou client**, **Lien de la vidéo** (Vimeo ou YouTube), **Résumé**.
 4. **Affiche** : une image en format portrait. Sans affiche, la première photo est utilisée avec un bandeau de la couleur du genre.
 5. **Photos** : la première sert d’image principale de la fiche. Tu peux envoyer les photos telles quelles, même lourdes : le site les redimensionne.
+   **Autres vidéos** (facultatif) : génériques, bonus, making-of… Colle les liens Vimeo ou YouTube ; elles s’affichent en grille sous les photos, avec le titre de ton choix (« Titre des autres vidéos »).
 6. **Enregistrer**.
 
 Le film se place tout seul par année. Si plusieurs films ont la même année, le champ **Ordre** permet de choisir lequel passe en premier (plus petit = premier).
