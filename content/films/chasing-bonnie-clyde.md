@@ -7,6 +7,9 @@ duree: 87 min / 52 min
 diffusion: VOD
 role: Coréalisateur avec Thomas Salva
 video: https://www.youtube.com/watch?v=t8NHGiqnZXc
+regarder:
+- plateforme: Apple TV
+  lien: https://tv.apple.com/fr/movie/chasing-bonnie--clyde/umc.cmc.5fjti8u699xhn2vv11fslr4fd
 affiche: /images/films/chasing-bonnie-clyde/Chasing-Bonnie-and-Clyde-Poster-FR.jpg
 photos:
 - image: /images/films/chasing-bonnie-clyde/05_ChasingBC_02_21.jpg
