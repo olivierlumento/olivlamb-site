@@ -19,7 +19,7 @@ export default {
     tri: (data) => annee(data.annee),
     signature: (data) => {
       if (data.signature) return data.signature;
-      const serie = /\d\s*[x×]\s*\d/i.test(String(data.duree || ""));
+      const serie = /\d\s*[x×]\s*\d|épisodes/i.test(String(data.duree || ""));
       const m = String(data.role || "").match(/avec (.+)$/i);
       return (serie ? "une série" : "un film") + " d’Olivier Lambert" + (m ? " et " + m[1] : "");
     },

@@ -23,13 +23,12 @@ et_aussi:
       l’univers : Une espèce à part avec Arte.tv.
     lien: https://www.youtube.com/watch?v=stCxLxBMjYA
   - texte: >-
-      En 2019, j’ai co-fondé Le 193, lieu de l’image et du partage au Pré
-      Saint-Gervais (93), avec une bande de copains dont Pierre Morel, Cyril
+      En 2019, j’ai co-fondé Le 193, lieu de l’image et du partage au Pré-Saint-Gervais (93), avec une bande de copains dont Pierre Morel, Cyril
       Marcilhacy ou Jean-Philippe Gras. 
     lien: https://le-193.fr/
   - texte: >-
       En mai 2009, à la sortie de mon école de journalisme (IFP, Paris 2
-      Panthéon-Assas), j'ai remporté la Bourse Charles Lescaut RFI. Pendant 1
+      Panthéon-Assas), j'ai remporté la Bourse Charles Lescaut RFI. Pendant un
       an, de septembre 2009 à septembre 2010, j’ai présenté les informations au
       micro de RFI.
     lien: http://www1.rfi.fr/pressefr/articles/113/article_742.asp
@@ -46,7 +45,7 @@ et_aussi:
 ---
 Fraîchement diplômé en journalisme (Institut français de presse [IFP](http://ifp.assas-universite.fr/fr/formations/offre-de-formation/master-information-communication-parcours-journalisme), Paris II Panthéon-Assas), je suis devenu réalisateur en 2009 avec les portraits documentaires [Brèves de trottoirs](/films/breves-de-trottoirs/) (co-réalisé avec le photographe Thomas Salva).
 
-Depuis, je réalise des documentaires, des fictions et des films de commandes notamment pour les institutions dédiées à l’art et à la culture.
+Depuis, je réalise des documentaires, des fictions et des films de commande notamment pour les institutions dédiées à l’art et à la culture.
 
 De [la guerre d’Algérie](/films/generations-guerre-dalgerie/) aux [prisons texanes](/films/chasing-bonnie-clyde/), de l’arrivée du [skateboard en campagne](/films/bowl-de-campagne/) à la [maladie de Parkinson](/films/jesus-ne-tremble-pas/), des ateliers d’un [artiste contemporain](/films/a-main-levee/) au garage d’un [athlète amputé](/films/sur-mes-deux-jambes/)…
 
