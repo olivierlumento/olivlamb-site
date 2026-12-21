@@ -175,6 +175,11 @@ h1, h2, h3 { font-weight: 900; letter-spacing: -.03em; line-height: .98; margin:
 .ap-aussi li:nth-child(3n)::before { background: var(--inst); }
 
 /* Pied de page */
+.nl { margin: 22px 0 18px; padding: 18px 20px; border-left: 6px solid var(--docu); background: rgba(0,0,0,.03); max-width: 520px; }
+.nl-titre { margin: 0; font-weight: 800; font-size: 18px; }
+.nl-texte { margin: 4px 0 14px; color: var(--muted); font-size: 15.5px; line-height: 1.45; }
+.nl-btn { display: inline-block; background: var(--ink); color: var(--paper); font-weight: 700; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; padding: 11px 18px; text-decoration: none; }
+.nl-btn:hover { background: var(--inst); }
 .foot { margin-top: clamp(56px, 9vw, 110px); border-top: 1px solid var(--rule); }
 .foot-in { display: flex; gap: 24px; align-items: flex-end; justify-content: space-between; padding-top: 36px; }
 .foot h2 { font-size: clamp(30px, 4.4vw, 54px); }

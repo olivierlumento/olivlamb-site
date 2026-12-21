@@ -46,9 +46,9 @@
     <div>
       <h2>{{ site.contact_titre }}</h2>
       <p class="foot-mail"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      {% include "newsletter.njk" %}
       <ul class="foot-liens">
         <li><a href="{{ site.instagram }}">Instagram</a></li>
-        <li><a href="{{ site.newsletter }}">{{ site.newsletter_nom }}</a></li>
         <li><a href="{{ site.lumento }}">Lumento</a></li>
       </ul>
     </div>
