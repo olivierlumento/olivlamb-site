@@ -11,7 +11,7 @@ content:
     filename: '{primary}.md'
     exclude: [films.11tydata.js]
     view:
-      fields: [titre, annee, categorie, visible]
+      fields: [titre, annee, ordre, categorie, visible]
       primary: titre
       sort: [annee, titre]
       search: [titre, diffusion]
@@ -27,6 +27,7 @@ content:
         options:
           values: [Documentaire, Fiction, Institutionnel]
       - { name: annee, label: Année, type: string, required: true, description: "Ex. 2024, ou 2018–2019 pour une série sur deux ans." }
+      - { name: ordre, label: Ordre sur l’accueil, type: number, description: "Les films sont classés par année. Pour plusieurs films de la même année : le plus petit numéro passe en premier." }
       - { name: duree, label: Format, type: string, description: "Ex. 52 min, Court métrage 2’20, Série 4 x 4 min." }
       - { name: diffusion, label: Diffusion ou client, type: string, description: "Pour un film institutionnel : le client (ex. Fondation Cartier). Sinon : le diffuseur (ex. France 2)." }
       - { name: role, label: Mon rôle, type: string, default: Auteur-réalisateur, description: "Laisse « Auteur-réalisateur » (non affiché) ou précise si c’est différent, ex. Coréalisateur avec Thomas Salva." }
@@ -90,7 +91,6 @@ content:
           - { name: nom, label: Nom(s), type: string }
           - { name: lien, label: Lien, type: string }
       - { name: visible, label: Afficher sur le site, type: boolean, default: true }
-      - { name: ordre, label: Ordre (si plusieurs films la même année), type: number, description: "Plus petit = affiché en premier. Facultatif." }
       - { name: ancienne_url, label: Ancienne adresse, type: string, hidden: true }
 
   - name: a-propos
