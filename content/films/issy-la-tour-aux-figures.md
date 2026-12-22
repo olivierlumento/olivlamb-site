@@ -4,7 +4,7 @@ categorie: Institutionnel
 annee: '2025'
 ordre: 1
 duree: 25 min
-diffusion: Musée Français de la Carte à jouer x Fondation Dubuffet
+diffusion: Exposition « Jean Dubuffet et la Tour aux figures », Musée Français de la Carte à jouer (2025-2026)
 role: Auteur-réalisateur
 video: https://vimeo.com/1163593032
 affiche: /images/films/issy-la-tour-aux-figures/issy-la-tour-aux-figures-affiche-gabarit.jpg

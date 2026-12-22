@@ -18,7 +18,7 @@ distinctions:
   - annee: 2023–2024
     film: Sur mes deux jambes
     lien: /films/sur-mes-deux-jambes/
-    texte: 3 prix et 27 sélections en festivals pour la première version, « Objectif 3000 m »
+    texte: 3 prix et plus de 20 sélections en festivals pour « Objectif 3000 m » (2022), la première version commandée par Salomon
   - annee: '2021'
     film: Lune de miel
     texte: Lauréat de l’Atelier Claude Miller et résidence d’écriture au Groupe Ouest pour ce scénario de long-métrage

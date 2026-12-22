@@ -4,7 +4,7 @@ categorie: Institutionnel
 annee: '2023'
 ordre: 5
 duree: 14'35
-diffusion: Fondation Cartier x Triennale Milano
+diffusion: Exposition « Siamo Foresta », Triennale Milano
 role: Auteur-réalisateur
 video: https://vimeo.com/837602488
 affiche: /images/films/diary-of-a-forest/diary-of-a-forest-affiche-gabarit.jpg

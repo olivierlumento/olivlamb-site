@@ -4,7 +4,7 @@ categorie: Documentaire
 annee: "2024"
 ordre: 4
 duree: 77 min / 52 min
-diffusion: Festivals & VOD / France 3 Occitanie
+diffusion: France 3, france.tv, festivals et VOD
 role: Auteur-réalisateur
 video: https://vimeo.com/680979095/4a4d27a804
 regarder:
@@ -51,4 +51,4 @@ ancienne_url: /films/sur-mes-deux-jambes/
 ---
 Depuis son amputation en 1984, Jérôme porte un rêve fou : créer une prothèse de sport accessible – en coût et en usage – pour permettre à tous les amputés de membres inférieurs de se remettre facilement à l’activité physique. Jusqu’au jour où des élèves ingénieurs à Albi s’emparent de son idée, et imaginent un prototype…
 
-Une première version, *Sur mes deux jambes : objectif 3000 m* (32 min), réalisée avec Salomon, a reçu 3 prix et 27 sélections en festivals en 2023 et 2024.
+Une première version, *Sur mes deux jambes : objectif 3000 m* (32 min, 2022), commandée par Salomon, a reçu 3 prix et plus de 20 sélections en festivals, et dépasse les 100 000 vues sur YouTube.
