@@ -46,7 +46,6 @@
     <div>
       <h2>{{ site.contact_titre }}</h2>
       <p class="foot-mail"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-      {% if not (page.url and page.url.startsWith("/films/")) %}{% include "newsletter.njk" %}{% endif %}
       <ul class="foot-liens">
         <li><a href="{{ site.instagram }}">{{ site.instagram_texte or "Instagram" }}</a></li>
         {%- if page.url and page.url.startsWith("/films/") %}
@@ -54,6 +53,7 @@
         {%- endif %}
         <li><a href="{{ site.lumento }}">Lumento</a></li>
       </ul>
+      {% if not (page.url and page.url.startsWith("/films/")) %}{% include "newsletter.njk" %}{% endif %}
     </div>
     <img class="foot-dessin" src="/assets/img/dessin.png" alt="Dessin d’Olivier Lambert, caméra à la main" width="280" height="403" loading="lazy">
   </div>

@@ -196,11 +196,12 @@ h1, h2, h3 { font-weight: 900; letter-spacing: -.03em; line-height: .98; margin:
 .dev-statut { margin: 0; font-size: 14.5px; color: var(--muted); }
 .dev-lien { margin: 8px 0 0; font-weight: 700; }
 @media (max-width: 760px) { .dev-liste { grid-template-columns: 1fr; } }
-.nl { margin: 22px 0 18px; padding: 18px 20px; border-left: 6px solid var(--docu); background: rgba(0,0,0,.03); max-width: 520px; }
-.nl-titre { margin: 0; font-weight: 800; font-size: 18px; }
-.nl-texte { margin: 4px 0 14px; color: var(--muted); font-size: 15.5px; line-height: 1.45; }
-.nl-btn { display: inline-block; background: var(--ink); color: var(--paper); font-weight: 700; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; padding: 11px 18px; text-decoration: none; }
-.nl-btn:hover { background: var(--inst); }
+.nl { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--rule); max-width: 580px; display: flex; gap: 20px; align-items: center; justify-content: space-between; }
+.nl-titre { margin: 0; font-weight: 800; font-size: 16px; }
+.nl-texte { margin: 3px 0 0; color: var(--muted); font-size: 14.5px; line-height: 1.45; }
+.nl-btn { flex: none; display: inline-block; border: 2px solid var(--ink); color: var(--ink); font-weight: 700; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; padding: 9px 15px; text-decoration: none; }
+.nl-btn:hover { background: var(--docu); }
+@media (max-width: 560px) { .nl { flex-direction: column; align-items: flex-start; gap: 12px; } }
 .foot { margin-top: clamp(56px, 9vw, 110px); border-top: 1px solid var(--rule); }
 .foot-in { display: flex; gap: 24px; align-items: flex-end; justify-content: space-between; padding-top: 36px; }
 .foot h2 { font-size: clamp(30px, 4.4vw, 54px); }
