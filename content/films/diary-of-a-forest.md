@@ -7,7 +7,7 @@ duree: 14'35
 diffusion: Fondation Cartier x Triennale Milano
 role: Auteur-réalisateur
 video: https://vimeo.com/837602488
-affiche: /images/films/diary-of-a-forest/diary-of-a-forest-affiche-tronc.jpg
+affiche: /images/films/diary-of-a-forest/diary-of-a-forest-affiche-gabarit.jpg
 photos:
 - image: /images/films/diary-of-a-forest/DiaryOfAForest_Still.jpg
 credits:

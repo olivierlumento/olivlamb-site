@@ -7,7 +7,7 @@ duree: 6 x 6 min
 diffusion: Fondation Cartier pour l’art contemporain
 role: Auteur-réalisateur
 video: https://www.youtube.com/watch?v=PD7_Fa_hipc
-affiche: /images/films/nous-les-arbres/nous-les-arbres-affiche.jpg
+affiche: /images/films/nous-les-arbres/nous-les-arbres-affiche-gabarit.jpg
 photos:
 - image: /images/films/nous-les-arbres/Capture-decran-2026-08-19-a-11.55.31.jpg
 - image: /images/films/nous-les-arbres/Capture-decran-2026-08-19-a-11.56.05.jpg

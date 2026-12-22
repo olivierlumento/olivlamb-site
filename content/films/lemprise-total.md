@@ -7,7 +7,7 @@ duree: 4 x 20 min
 diffusion: Greenpeace France
 role: Auteur-réalisateur
 video: https://www.youtube.com/watch?v=yq53A38PldY
-affiche: /images/films/lemprise-total/LEMPRISE-TOTAL.jpg
+affiche: /images/films/lemprise-total/lemprise-total-affiche-gabarit.jpg
 photos:
 - image: /images/films/lemprise-total/Capture-decran-2026-08-18-a-15.47.49.jpg
 - image: /images/films/lemprise-total/Capture-decran-2026-08-18-a-15.46.24.jpg

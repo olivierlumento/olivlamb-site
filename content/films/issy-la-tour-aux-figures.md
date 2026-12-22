@@ -7,7 +7,7 @@ duree: 25 min
 diffusion: Musée Français de la Carte à jouer x Fondation Dubuffet
 role: Auteur-réalisateur
 video: https://vimeo.com/1163593032
-affiche: /images/films/issy-la-tour-aux-figures/issy-affiche.jpg
+affiche: /images/films/issy-la-tour-aux-figures/issy-la-tour-aux-figures-affiche-gabarit.jpg
 photos:
 - image: /images/films/issy-la-tour-aux-figures/IssyTourFigures_Screenshot_01.jpg
   legende: Vue aérienne de la Tour aux figures de Jean Dubuffet à Issy-les-Moulineaux

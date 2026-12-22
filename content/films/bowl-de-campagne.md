@@ -4,7 +4,7 @@ categorie: Documentaire
 annee: '2019'
 ordre: 10
 duree: 21 min
-diffusion: Indépendant
+diffusion: Festivals
 role: Auteur-réalisateur
 video: https://vimeo.com/358332737
 affiche: /images/films/bowl-de-campagne/bowl-de-campagne.jpg

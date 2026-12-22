@@ -7,7 +7,7 @@ duree: 5 x 5 min
 diffusion: Fondation Cartier pour l’art contemporain
 role: Coréalisateur avec Thomas Salva
 video: https://www.youtube.com/watch?v=wEwt3PKOgqE
-affiche: /images/films/les-coulisses-dune-collection/coulisses-collection-affiche.jpg
+affiche: /images/films/les-coulisses-dune-collection/les-coulisses-dune-collection-affiche-gabarit.jpg
 photos:
 - image: /images/films/les-coulisses-dune-collection/Capture-decran-2026-08-19-a-12.18.56.jpg
 - image: /images/films/les-coulisses-dune-collection/Capture-decran-2026-08-19-a-12.19.29.jpg
