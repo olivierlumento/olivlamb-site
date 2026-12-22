@@ -4,7 +4,7 @@ categorie: Fiction
 annee: '2026'
 ordre: 0
 duree: 2'20
-diffusion: Indépendant
+diffusion: Festivals
 role: Auteur-réalisateur
 video: https://www.youtube.com/watch?v=tkIq_CRHzTw
 affiche: /images/films/vegerance/vegerance-affiche.jpg

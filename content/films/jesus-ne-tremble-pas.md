@@ -10,7 +10,7 @@ affiche: /images/films/jesus-ne-tremble-pas/Affiche_Web_FR_BD.jpg
 photos:
   - image: /images/films/jesus-ne-tremble-pas/JNTP_01.jpg
     legende: >-
-      Jésus (Bastien Ughetto) le champion de bilboquet embrasse son kendama à
+      Jésus (Bastien Ughetto) le champion de bilboquet embrasse son bilboquet à
       l'entraînement
   - image: /images/films/jesus-ne-tremble-pas/JNTP_03.jpg
     legende: >-
@@ -151,4 +151,4 @@ credits:
 visible: true
 ancienne_url: /films/jesus-ne-tremble-pas/
 ---
-Jésus, âgé de 33 ans, détient le titre de champion du monde dans une discipline inhabituelle : le kendama. Alors que le championnat approche, le favori est affecté par des tremblements incontrôlables. Confronté à ces symptômes, Jésus doit trouver une solution pour sauver sa réputation…
+Jésus, âgé de 33 ans, détient le titre de champion du monde dans une discipline inhabituelle : le bilboquet. Alors que le championnat approche, le favori est affecté par des tremblements incontrôlables. Confronté à ces symptômes, Jésus doit trouver une solution pour sauver sa réputation…
