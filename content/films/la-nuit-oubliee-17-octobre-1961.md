@@ -39,7 +39,7 @@ photos:
   legende: Photo d'un lieu présenté dans la plateforme
 prix:
 - Prix de l’inattendu – Prix Historia 2012
-- Grand Prix du Jury – WebTV Festival La Rochelle 2011
+- Grand Prix du Jury – WebTV Festival La Rochelle 2012
 - Lauréat – Fonds de soutien MotionMaker Dailymotion 2011
 - Bourse d’aide à l’écriture Nouveaux médias – CNC 2011
 presse:

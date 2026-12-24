@@ -30,7 +30,7 @@ distinctions:
     film: Chasing Bonnie & Clyde
     lien: /films/chasing-bonnie-clyde/
     texte: Meilleur documentaire au Cinema on the Bayou et 4 autres prix internationaux
-  - annee: '2011'
+  - annee: '2012'
     film: La Nuit oubliée – 17 octobre 1961
     lien: /films/la-nuit-oubliee-17-octobre-1961/
     texte: Grand Prix du Jury du WebTV Festival de La Rochelle et Prix de l’inattendu Historia
