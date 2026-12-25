@@ -3,7 +3,7 @@ titre: Brèves de Cannes
 categorie: Documentaire
 annee: '2010'
 ordre: 18
-duree: 10 x 2 min
+duree: 10 × 2 min 20
 diffusion: GQmagazine.fr
 role: Coréalisateur avec Thomas Salva
 video: https://www.youtube.com/watch?v=2ZHAGKLm338
@@ -58,4 +58,6 @@ ancienne_url: /films/breves-de-cannes/
 visible: true
 ---
 
-Festival de Cannes 2010. Pendant 10 jours, Olivier Lambert et Thomas Salva proposent leurs « Brèves de Cannes », un portrait en vidéo d’un festivalier anonyme ou célèbre.
+Festival de Cannes 2010. Pendant 10 jours, Olivier Lambert et Thomas Salva proposent leurs « Brèves de Cannes » : chaque jour, sur GQmagazine.fr, le portrait en vidéo d’un festivalier anonyme ou célèbre.
+
+Une version quotidienne des Brèves de trottoirs, imaginée avec leurs producteurs de Darjeeling, autour du tapis rouge plutôt que dessus : Thierry qui arrive de Bangkok, Corinne et son escabeau face aux marches, Ximena, envoyée spéciale d’une télé colombienne, Eugène qui sculpte des gueules de stars dans le bois, Bertrand qui livre les croissants de la Croisette…
