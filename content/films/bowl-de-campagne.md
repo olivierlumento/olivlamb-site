@@ -16,8 +16,7 @@ photos:
 - image: /images/films/bowl-de-campagne/Bowl_de_Campagane_Photo_Skali_Affiche.jpg
 - image: /images/films/bowl-de-campagne/Bowl_de_Campagane_Photo_DV_Tom.jpg
 prix:
-- texte: Meilleur court métrage documentaire Skateboard – Paris Surf & Skate Film Festival 2019
-  url: http://www.pssff.fr/archives/article/edition-2019
+- Meilleur court métrage documentaire Skateboard – Paris Surf & Skate Film Festival 2019
 festivals:
 - texte: Festival des Films Inspirants et Positifs 2021
 - texte: DocFeed 2020
@@ -27,6 +26,7 @@ festivals:
 - texte: Clean Shorts Film Festival 2020
 - texte: Festival International du Film d’Éducation 2019
 - texte: Paris Surf & Skate Film Festival 2019
+  lien: http://www.pssff.fr/archives/article/edition-2019
 - texte: Great Lakes International Film Festival 2019
 - texte: Partie(s) de campagne 2019
 presse:

@@ -24,6 +24,8 @@ photos:
 festivals:
 - texte: Sélection officielle 50 finalistes – Nikon Film Festival 2026
   lien: https://www.festivalnikon.fr/films/selection-prix-jury
+- texte: Compétition – Un Brin de Court, Vichy International Film Festival 2026
+  lien: https://www.viff.info/
 presse:
 - titre: 'La sélection officielle de la 16e édition du Nikon Film Festival dévoilée : la beauté sous toutes ses formes'
   source: Konbini
